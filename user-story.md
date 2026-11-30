@@ -17,24 +17,30 @@ US1: As a customer, I want to see today's menu with prices so that I can decide 
 US - User Story
 -->
 
-### Feature: 
-US1:
+### Feature: Outfit Builder 
+US1: Users can select and combine items across multiple categories (tops, bottoms, outerwear, and accessories). 
 
-US2:
 
-US3:
+US2:  Users can add, swap, or remove individual items without clearing the rest of the outfit. 
 
-### Feature: 
-US1:
 
-US2:
 
-US3:
 
-### Feature:
-US1:
+### Feature: Outfit Gallery & Style Filters 
 
-US2:
+US1: The lookbook displays organized outfit collections with product images and layouts. 
 
-US3:
+
+AC2: Users can filter items by category, style, color, and occasion. 
+
+
+
+### Feature: Product Details with Size Guide
+
+US1: Product pages display the item name, price, description, images, and an interactive size guide. 
+
+
+US2: Users can select an available size, while out-of-stock sizes or items are disabled from selection. 
+
+
 

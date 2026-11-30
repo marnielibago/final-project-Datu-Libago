@@ -1,11 +1,285 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>App Name</title>
+    <title>Mode Match | Fashion Store</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Mode<span>Match.</span></a>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#collections">Collections</a>
+                <a href="#lookbook">Lookbook</a>
+                <a href="#outfit-builder">Outfit Builder</a>
+                <a href="#size-guide">Size Guide</a>
+            </div>
+
+            <a href="#cart" class="cart-link">
+                Cart (<span id="cart-count">0</span>)
+            </a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">FIND YOUR STYLE</p>
+                <h1>Fashion that<br>matches <span>you.</span></h1>
+                <p>
+                    Discover outfits, explore different styles,
+                    and create looks that express who you are.
+                </p>
+                <a href="#collections" class="main-button">
+                    Explore Collections
+                </a>
+            </div>
+
+            <div class="hero-decoration">
+                <div class="hero-circle">MM</div>
+                <p>YOUR STYLE. YOUR MATCH.</p>
+            </div>
+        </section>
+
+        <!-- COLLECTIONS -->
+        <section class="section" id="collections">
+            <div class="section-heading">
+                <p class="eyebrow">EXPLORE OUR STORE</p>
+                <h2>Our Collections</h2>
+                <p>Find your perfect fashion match.</p>
+            </div>
+
+            <div class="collection-categories">
+                <button class="collection-card" data-collection="female">
+                    <span>01</span>
+                    <h3>Women's Collection</h3>
+                    <p>Elegant and everyday styles</p>
+                    <strong>Explore Collection →</strong>
+                </button>
+
+                <button class="collection-card" data-collection="boys">
+                    <span>02</span>
+                    <h3>Boys' Collection</h3>
+                    <p>Comfortable and trendy outfits</p>
+                    <strong>Explore Collection →</strong>
+                </button>
+
+                <button class="collection-card" data-collection="unisex">
+                    <span>03</span>
+                    <h3>Unisex Collection</h3>
+                    <p>Fashion for everyone</p>
+                    <strong>Explore Collection →</strong>
+                </button>
+            </div>
+        </section>
+
+        <!-- LOOKBOOK / PRODUCTS -->
+        <section class="section products-section" id="lookbook">
+            <div class="section-heading">
+                <p class="eyebrow">FASHION DISCOVERY</p>
+                <h2>Fashion Lookbook</h2>
+                <p>Browse our products and find your next favorite outfit.</p>
+            </div>
+
+            <div class="filter-container">
+                <input
+                    type="search"
+                    id="search-input"
+                    placeholder="Search products..."
+                >
+
+                <select id="gender-filter">
+                    <option value="all">All Collections</option>
+                    <option value="female">Women's Collection</option>
+                    <option value="boys">Boys' Collection</option>
+                    <option value="unisex">Unisex Collection</option>
+                </select>
+
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                    <option value="tops">Tops</option>
+                    <option value="bottoms">Bottoms</option>
+                    <option value="outerwear">Outerwear</option>
+                    <option value="accessories">Accessories</option>
+                </select>
+
+                <select id="style-filter">
+                    <option value="all">All Styles</option>
+                    <option value="casual">Casual</option>
+                    <option value="formal">Formal</option>
+                    <option value="streetwear">Streetwear</option>
+                    <option value="minimalist">Minimalist</option>
+                </select>
+
+                <select id="color-filter">
+                    <option value="all">All Colors</option>
+                    <option value="black">Black</option>
+                    <option value="white">White</option>
+                    <option value="pink">Pink</option>
+                    <option value="red">Red</option>
+                    <option value="blue">Blue</option>
+                    <option value="brown">Brown</option>
+                    <option value="beige">Beige</option>
+                    <option value="gray">Gray</option>
+                    <option value="green">Green</option>
+                    <option value="purple">Purple</option>
+                    <option value="yellow">Yellow</option>
+                    <option value="orange">Orange</option>
+                </select>
+
+                <select id="occasion-filter">
+                    <option value="all">All Occasions</option>
+                    <option value="school">School</option>
+                    <option value="everyday">Everyday</option>
+                    <option value="work">Work</option>
+                    <option value="party">Party</option>
+                </select>
+
+                <button id="reset-filters" class="reset-button">
+                    Reset Filters
+                </button>
+            </div>
+
+            <p id="product-result-count" class="result-count"></p>
+
+            <div class="product-grid" id="lookbook-grid"></div>
+        </section>
+
+        <!-- OUTFIT BUILDER -->
+        <section class="section outfit-section" id="outfit-builder">
+            <div class="section-heading">
+                <p class="eyebrow">CREATE YOUR OWN LOOK</p>
+                <h2>Outfit Builder</h2>
+                <p>Choose pieces and put together your favorite outfit.</p>
+            </div>
+
+            <div class="builder-layout">
+                <div class="builder-products">
+                    <h3>Choose Your Products</h3>
+                    <select id="builder-category">
+                        <option value="all">All Products</option>
+                        <option value="tops">Tops</option>
+                        <option value="bottoms">Bottoms</option>
+                        <option value="outerwear">Outerwear</option>
+                        <option value="accessories">Accessories</option>
+                    </select>
+
+                    <div id="styling-products" class="builder-product-grid"></div>
+                </div>
+
+                <div class="outfit-preview">
+                    <h3>Your Selected Outfit</h3>
+
+                    <div class="outfit-slot">
+                        <h4>Tops</h4>
+                        <div id="selected-tops">No top selected</div>
+                    </div>
+
+                    <div class="outfit-slot">
+                        <h4>Bottoms</h4>
+                        <div id="selected-bottoms">No bottoms selected</div>
+                    </div>
+
+                    <div class="outfit-slot">
+                        <h4>Outerwear</h4>
+                        <div id="selected-outerwear">No outerwear selected</div>
+                    </div>
+
+                    <div class="outfit-slot">
+                        <h4>Accessories</h4>
+                        <div id="selected-accessories">No accessories selected</div>
+                    </div>
+
+                    <div id="outfit-result"></div>
+                    <button id="clear-outfit" class="secondary-button">
+                        Clear Outfit
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SIZE GUIDE -->
+        <section class="section" id="size-guide">
+            <div class="section-heading">
+                <p class="eyebrow">FIND YOUR FIT</p>
+                <h2>Size Guide</h2>
+                <p>Use this guide to help choose your clothing size.</p>
+            </div>
+
+            <div class="size-table-wrapper">
+                <table class="size-table">
+                    <thead>
+                        <tr>
+                            <th>Size</th>
+                            <th>Chest</th>
+                            <th>Waist</th>
+                            <th>Hip</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Small</td>
+                            <td>34–36 in</td>
+                            <td>26–28 in</td>
+                            <td>35–37 in</td>
+                        </tr>
+                        <tr>
+                            <td>Medium</td>
+                            <td>38–40 in</td>
+                            <td>30–32 in</td>
+                            <td>39–41 in</td>
+                        </tr>
+                        <tr>
+                            <td>Large</td>
+                            <td>42–44 in</td>
+                            <td>34–36 in</td>
+                            <td>43–45 in</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="size-note">
+                    Measurements are general estimates. Actual sizing may vary by product.
+                </p>
+            </div>
+        </section>
+
+        <!-- SHOPPING CART -->
+        <section class="section cart-section" id="cart">
+            <div class="section-heading">
+                <p class="eyebrow">YOUR SELECTED ITEMS</p>
+                <h2>Shopping Cart</h2>
+                <p>Review the products you want to purchase.</p>
+            </div>
+
+            <div id="cart-items" class="cart-items"></div>
+
+            <div class="cart-summary">
+                <h3>Total: ₱<span id="cart-total">0</span></h3>
+                <button id="checkout-button" class="main-button">
+                    Proceed to Checkout
+                </button>
+                <p id="checkout-message"></p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <a href="#home" class="logo footer-logo">Mode<span>Match.</span></a>
+        <p>Discover your style. Find your match.</p>
+        <p class="copyright">© 2026 Mode Match. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>

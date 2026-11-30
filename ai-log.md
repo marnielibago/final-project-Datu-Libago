@@ -42,9 +42,24 @@ Minimum of 5 meaningful AI logs.
 -->
 
 ## Entry 1: [Date]
-- **User story:**
-- **What I asked:**
-- **What the AI suggested:**
-- **What I changed or rejected, and why:**
-- **How I tested it:**
-- **What I learned:**
+- **User story:** US1:View Fashion Lookbook
+- **What I asked:** how to create a fashion lookbook that displays different outfit ideas using HTML and CSS SCRIPT.JS OF OUR User story: View Fashion Lookbook
+- **What the AI suggested:**Plan for Fashion Lookbook (4 Steps)
+HTML container (index.html): Add a heading and an empty container (like a <section> or <div> with a clear id) where JavaScript will render the outfit cards.
+
+JavaScript outfit data & render function (script.js): Store an array of outfit objects (title, style/occasion, pieces, and image info) and write a function that builds and displays each outfit card inside the container.
+
+Responsive card grid (styles.css): Style the lookbook grid and cards so they look clean on phones and wider screens, with accessible alt text on images.
+
+**Test & log:**Plan for Fashion Lookbook (4 Steps)
+HTML container (index.html): Add a heading and an empty container (like a <section> or <div> with a clear id) where JavaScript will render the outfit cards.
+
+JavaScript outfit data & render function (script.js): Store an array of outfit objects (title, style/occasion, pieces, and image info) and write a function that builds and displays each outfit card inside the container.
+
+Responsive card grid (styles.css): Style the lookbook grid and cards so they look clean on phones and wider screens, with accessible alt text on images.
+
+Test & log: Open the page on desktop and phone viewports to verify all outfit ideas render properly, commit to GitHub, and record an entry in ai-log.md.
+
+- **What I changed or rejected, and why:** I decided to use a simple and clean layout so users can easily browse different outfit inspirations.
+- **How I tested it:** I opened the page using Live Server and checked if the outfit images and descriptions displayed properly.
+- **What I learned:** I learned how HTML and CSS can be used together to create an organized fashion lookbook and It will not display the picture unless we attach an image.
