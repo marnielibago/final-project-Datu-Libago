@@ -9,10 +9,7 @@
 </head>
 <body>
 
-     <!-- ==========================================
-         MAIN HEADER AND NAVIGATION
-         Buttons switch pages instead of scrolling.
-    =========================================== -->
+     <!--MAIN HEADER AND NAVIGATION-->
     <header class="site-header">
         <a href="#" class="logo" data-page="home">Mode<span>Match.</span></a>
 
@@ -34,23 +31,39 @@
     <main class="app-main">
 
 
-        <!-- HOME -->
-        <section class="hero" id="home">
-            <div class="hero-content">
-                <p class="eyebrow">FIND YOUR STYLE</p>
-                <h1>Fashion that<br>matches <span>you.</span></h1>
-                <p>
-                    Discover outfits, explore different styles,
-                    and create looks that express who you are.
-                </p>
-                <a href="#collections" class="main-button">
-                    Explore Collections
-                </a>
+        <!--HOME PAGE-->
+        <section id="page-home" class="app-page active-page">
+            <div class="hero-card">
+                <div>
+                    <p class="eyebrow">YOUR STYLE. YOUR MATCH.</p>
+                    <h1>Fashion that matches you.</h1>
+                    <p class="hero-text">Shop clothing, explore outfit ideas, and build a look that works for you.</p>
+                    <div class="button-row">
+                        <button class="primary-button" data-page="lookbook">Start Shopping</button>
+                        <button class="secondary-button" data-page="builder">Build an Outfit</button>
+                    </div>
+                </div>
+                <div class="hero-photo-card">
+                    <img src="images/shirt-beige.jpg" alt="Beige fashion shirt">
+                </div>
             </div>
 
-            <div class="hero-decoration">
-                <div class="hero-circle">MM</div>
-                <p>YOUR STYLE. YOUR MATCH.</p>
+            <div class="quick-section">
+                <div class="section-heading compact-heading">
+                    <p class="eyebrow">SHOP BY COLLECTION</p>
+                    <h2>Find your category</h2>
+                </div>
+                <div class="quick-grid">
+                    <button class="quick-card" data-collection="female" data-page="lookbook">
+                        <span>01</span><strong>Women</strong><small>Simple everyday fashion</small>
+                    </button>
+                    <button class="quick-card" data-collection="boys" data-page="lookbook">
+                        <span>02</span><strong>Men</strong><small>Clean and comfortable styles</small>
+                    </button>
+                    <button class="quick-card" data-collection="unisex" data-page="lookbook">
+                        <span>03</span><strong>Unisex</strong><small>Styles for everyone</small>
+                    </button>
+                </div>
             </div>
         </section>
 
