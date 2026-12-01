@@ -9,26 +9,30 @@
 </head>
 <body>
 
-    <!-- NAVIGATION -->
-    <header>
-        <nav class="navbar">
-            <a href="#home" class="logo">Mode<span>Match.</span></a>
+     <!-- ==========================================
+         MAIN HEADER AND NAVIGATION
+         Buttons switch pages instead of scrolling.
+    =========================================== -->
+    <header class="site-header">
+        <a href="#" class="logo" data-page="home">Mode<span>Match.</span></a>
 
-            <div class="nav-links">
-                <a href="#home">Home</a>
-                <a href="#collections">Collections</a>
-                <a href="#lookbook">Lookbook</a>
-                <a href="#outfit-builder">Outfit Builder</a>
-                <a href="#size-guide">Size Guide</a>
-            </div>
-
-            <a href="#cart" class="cart-link">
-                Cart (<span id="cart-count">0</span>)
-            </a>
+        <nav class="main-nav" aria-label="Main navigation">
+            <button class="nav-button active" data-page="home">Home</button>
+            <button class="nav-button" data-page="lookbook">Lookbook</button>
+            <button class="nav-button" data-page="builder">Outfit Builder</button>
+            <button class="nav-button cart-nav-button" data-page="cart">Cart <span id="cart-count">0</span></button>
+            <button class="nav-button" data-page="settings">Settings</button>
+            <button class="nav-button" data-page="about">About</button>
         </nav>
+
+        <div class="user-area">
+            <span id="welcome-name">Hi, User</span>
+            <button id="logout-button" class="text-button">Change User</button>
+        </div>
     </header>
 
-    <main>
+    <main class="app-main">
+
 
         <!-- HOME -->
         <section class="hero" id="home">
