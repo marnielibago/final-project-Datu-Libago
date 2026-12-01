@@ -1,46 +1,34 @@
 # User Stories
-<!--
-A user story describes ONE thing a user wants to do, from their point of view.
-Write 3–5 stories using this format:
 
-As a [type of user], I want to [do something] so that [I get this benefit].
+## Feature: Outfit Builder
 
-Tips:
-- Give each story an ID (US1, US2...). You'll use these IDs in acceptance-criteria.md.
-- One action per story. If you see "and" in the middle, split it into two stories.
-- The "so that" part is the reason. If you can't think of one, you may not need that feature.
-- Put your most important story first. That's the one you'll build first.
+**User story 1:** As a user, I want to select clothing pieces from different categories, 
+so that I can create a coordinated outfit.
 
-Example:
-US1: As a customer, I want to see today's menu with prices so that I can decide what to order.
+**User story 2:** As a user, I want to change a selected clothing piece, 
+so that I can try different combinations without rebuilding my whole outfit.
 
-US - User Story
--->
+**User story 3:** As a user, I want to see my selected outfit while I choose more clothing pieces, 
+so that I can understand how the outfit looks before checkout.
 
-### Feature: Outfit Builder 
-US1: Users can select and combine items across multiple categories (tops, bottoms, outerwear, and accessories). 
+## Feature: Outfit Gallery & Style Filters
 
+**User story 1:** As a user, I want to browse complete outfit ideas, 
+so that I can get inspiration for what to wear.
 
-US2:  Users can add, swap, or remove individual items without clearing the rest of the outfit. 
+**User story 2:** As a user, I want to filter clothing by collection and category, 
+so that I can find products that match what I am looking for.
 
+**User story 3:** As a user, I want to use an outfit idea in the Outfit Builder, 
+so that I can edit the suggested outfit for my own preferences.
 
+## Feature: Product Details with Size Guide
 
+**User story 1:** As a user, I want to view product details, 
+so that I can understand the clothing before adding it to my cart.
 
-### Feature: Outfit Gallery & Style Filters 
+**User story 2:** As a user, I want to choose a color and available size,
+so that I can select the product variation I want to buy.
 
-US1: The lookbook displays organized outfit collections with product images and layouts. 
-
-
-AC2: Users can filter items by category, style, color, and occasion. 
-
-
-
-### Feature: Product Details with Size Guide
-
-US1: Product pages display the item name, price, description, images, and an interactive size guide. 
-
-
-US2: Users can select an available size, while out-of-stock sizes or items are disabled from selection. 
-
-
-
+**User story 3:** As a user, I want to check stock availability and the size guide, 
+so that I can avoid selecting unavailable sizes and choose a suitable size.
