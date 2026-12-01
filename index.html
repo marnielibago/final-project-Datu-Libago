@@ -146,6 +146,50 @@
             </div>
         </section>
 
+          <!-- PRODUCT DETAILS PAGE -->
+        <section id="page-product" class="app-page">
+            <button class="back-button" data-page="lookbook">← Back to Shop</button>
+            <div id="product-details" class="product-details"></div>
+        </section>
+
+        <!-- OUTFIT BUILDER PAGE -->
+        <section id="page-builder" class="app-page">
+            <div class="section-heading">
+                <p class="eyebrow">CREATE YOUR OWN LOOK</p>
+                <h1>Outfit Builder</h1>
+                <p>Select pieces and see your outfit update without leaving the page.</p>
+            </div>
+
+            <div class="builder-layout">
+                <aside class="selected-outfit-panel">
+                    <div class="sticky-panel">
+                        <h2>Your Selected Outfit</h2>
+                        <p class="panel-note">Your selected pieces stay here while you shop.</p>
+                        <div id="selected-outfit-list" class="selected-outfit-list"></div>
+                        <div class="builder-total">
+                            <span>Total</span>
+                            <strong id="outfit-total">₱0</strong>
+                        </div>
+                        <button id="builder-checkout" class="primary-button full-button" disabled>Checkout Outfit</button>
+                        <button id="clear-outfit" class="secondary-button full-button">Clear Outfit</button>
+                    </div>
+                </aside>
+
+                <div class="builder-products-panel">
+                    <div class="builder-toolbar">
+                        <label for="builder-category">Choose a category</label>
+                        <select id="builder-category">
+                            <option value="all">All Products</option>
+                            <option value="tops">Tops</option>
+                            <option value="bottoms">Bottoms</option>
+                            <option value="outerwear">Outerwear</option>
+                            <option value="accessories">Accessories</option>
+                        </select>
+                    </div>
+                    <div id="styling-products" class="builder-product-grid"></div>
+                </div>
+            </div>
+        </section>
 
     <!-- FOOTER -->
     <footer>
