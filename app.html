@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mode Match | Welcome</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+
+    <!--USERNAME / ENTRY SCREEN-->
+
+    <main class="auth-card">
+        <p class="eyebrow">MODE MATCH</p>
+        <h1>Welcome to Mode Match</h1>
+        <p class="auth-text">Create your style space by entering a username.</p>
+
+        <form id="username-form" class="auth-form">
+            <label for="username-input">Username</label>
+            <input id="username-input" type="text" maxlength="20" placeholder="Enter your username" autocomplete="off" required>
+            <p id="username-error" class="form-error" aria-live="polite"></p>
+            <button type="submit" class="primary-button">Enter Mode Match</button>
+        </form>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
