@@ -82,124 +82,70 @@
             </div>
 
       
-        <!-- OUTFIT BUILDER -->
-        <section class="section outfit-section" id="outfit-builder">
-            <div class="section-heading">
-                <p class="eyebrow">CREATE YOUR OWN LOOK</p>
-                <h2>Outfit Builder</h2>
-                <p>Choose pieces and put together your favorite outfit.</p>
+       <!-- Outfit Ideas tab -->
+            <div id="lookbook-ideas" class="tab-panel active-tab-panel">
+                <div class="ideas-grid">
+                    <article class="idea-card">
+                        <img src="images/shirt-beige.jpg" alt="Beige casual outfit inspiration">
+                        <div class="idea-content">
+                            <span class="tag">Everyday</span>
+                            <h3>Neutral Everyday</h3>
+                            <p>Beige top with relaxed neutral bottoms.</p>
+                            <button class="primary-button use-outfit-button" data-outfit="neutral">Use This Outfit</button>
+                        </div>
+                    </article>
+                    <article class="idea-card">
+                        <img src="images/shirt-black.jpg" alt="Black minimalist outfit inspiration">
+                        <div class="idea-content">
+                            <span class="tag">Minimalist</span>
+                            <h3>Black &amp; Clean</h3>
+                            <p>Simple dark pieces for an easy look.</p>
+                            <button class="primary-button use-outfit-button" data-outfit="black">Use This Outfit</button>
+                        </div>
+                    </article>
+                    <article class="idea-card">
+                        <img src="images/shirt-pink.jpg" alt="Pink casual outfit inspiration">
+                        <div class="idea-content">
+                            <span class="tag">Casual</span>
+                            <h3>Soft Weekend</h3>
+                            <p>A relaxed look with a soft color accent.</p>
+                            <button class="primary-button use-outfit-button" data-outfit="weekend">Use This Outfit</button>
+                        </div>
+                    </article>
+                </div>
             </div>
 
-            <div class="builder-layout">
-                <div class="builder-products">
-                    <h3>Choose Your Products</h3>
-                    <select id="builder-category">
-                        <option value="all">All Products</option>
+            <!-- Shop tab -->
+            <div id="lookbook-shop" class="tab-panel">
+                <div class="shop-toolbar">
+                    <input id="search-input" type="search" placeholder="Search clothing...">
+                    <select id="gender-filter">
+                        <option value="all">All Collections</option>
+                        <option value="female">Women</option>
+                        <option value="boys">Men</option>
+                        <option value="unisex">Unisex</option>
+                    </select>
+                    <select id="category-filter">
+                        <option value="all">All Categories</option>
                         <option value="tops">Tops</option>
                         <option value="bottoms">Bottoms</option>
                         <option value="outerwear">Outerwear</option>
                         <option value="accessories">Accessories</option>
                     </select>
-
-                    <div id="styling-products" class="builder-product-grid"></div>
+                    <select id="style-filter">
+                        <option value="all">All Styles</option>
+                        <option value="casual">Casual</option>
+                        <option value="minimalist">Minimalist</option>
+                        <option value="streetwear">Streetwear</option>
+                        <option value="formal">Formal</option>
+                    </select>
+                    <button id="reset-filters" class="small-button">Reset</button>
                 </div>
-
-                <div class="outfit-preview">
-                    <h3>Your Selected Outfit</h3>
-
-                    <div class="outfit-slot">
-                        <h4>Tops</h4>
-                        <div id="selected-tops">No top selected</div>
-                    </div>
-
-                    <div class="outfit-slot">
-                        <h4>Bottoms</h4>
-                        <div id="selected-bottoms">No bottoms selected</div>
-                    </div>
-
-                    <div class="outfit-slot">
-                        <h4>Outerwear</h4>
-                        <div id="selected-outerwear">No outerwear selected</div>
-                    </div>
-
-                    <div class="outfit-slot">
-                        <h4>Accessories</h4>
-                        <div id="selected-accessories">No accessories selected</div>
-                    </div>
-
-                    <div id="outfit-result"></div>
-                    <button id="clear-outfit" class="secondary-button">
-                        Clear Outfit
-                    </button>
-                </div>
+                <p id="product-result-count" class="result-count"></p>
+                <div id="lookbook-grid" class="product-grid"></div>
             </div>
         </section>
 
-        <!-- SIZE GUIDE -->
-        <section class="section" id="size-guide">
-            <div class="section-heading">
-                <p class="eyebrow">FIND YOUR FIT</p>
-                <h2>Size Guide</h2>
-                <p>Use this guide to help choose your clothing size.</p>
-            </div>
-
-            <div class="size-table-wrapper">
-                <table class="size-table">
-                    <thead>
-                        <tr>
-                            <th>Size</th>
-                            <th>Chest</th>
-                            <th>Waist</th>
-                            <th>Hip</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Small</td>
-                            <td>34–36 in</td>
-                            <td>26–28 in</td>
-                            <td>35–37 in</td>
-                        </tr>
-                        <tr>
-                            <td>Medium</td>
-                            <td>38–40 in</td>
-                            <td>30–32 in</td>
-                            <td>39–41 in</td>
-                        </tr>
-                        <tr>
-                            <td>Large</td>
-                            <td>42–44 in</td>
-                            <td>34–36 in</td>
-                            <td>43–45 in</td>
-                        </tr>
-                    </tbody>
-                </table>
-                <p class="size-note">
-                    Measurements are general estimates. Actual sizing may vary by product.
-                </p>
-            </div>
-        </section>
-
-        <!-- SHOPPING CART -->
-        <section class="section cart-section" id="cart">
-            <div class="section-heading">
-                <p class="eyebrow">YOUR SELECTED ITEMS</p>
-                <h2>Shopping Cart</h2>
-                <p>Review the products you want to purchase.</p>
-            </div>
-
-            <div id="cart-items" class="cart-items"></div>
-
-            <div class="cart-summary">
-                <h3>Total: ₱<span id="cart-total">0</span></h3>
-                <button id="checkout-button" class="main-button">
-                    Proceed to Checkout
-                </button>
-                <p id="checkout-message"></p>
-            </div>
-        </section>
-
-    </main>
 
     <!-- FOOTER -->
     <footer>
