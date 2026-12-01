@@ -1,65 +1,71 @@
-# AI Log
-<!--
-This file is your record of how you worked with AI (Gemini, ChatGPT, or Claude).
-Using AI is allowed. Hiding it is not. This log shows your instructor that YOU
-reviewed, understood, and made decisions about your code.
+## AI Log
 
-WHEN to add an entry:
-- Every time you use AI to plan, write, explain, or debug a part of your app.
-- Add the entry right after that step works, BEFORE you commit. Don't write it all at the end.
+# Entry 1: November 24, 2026
 
-HOW to write an entry:
-- Copy the template below and fill it in. Newest entry at the bottom.
-- Write in your own words. Short is fine, but be specific.
-- "What I changed or rejected" is the most important part. Even small changes count:
-  renaming a class, fixing a bug the AI made, simplifying code, or saying no to a suggestion.
-- If you used the AI's code exactly as given, write why it was okay and what you checked.
+- User story: US1: View Fashion Lookbook & Style Filters
 
-TEMPLATE (copy from here):
+- What I asked: How to create a fashion lookbook that displays different outfit ideas and filterable clothing items using HTML, CSS, and JavaScript.
 
-## Entry [#]: [Date]
-- **User story:** [US# and short title]
-- **What I asked:** [Your prompt, or a short summary of it]
-- **What the AI suggested:** [1–2 sentences summarizing the AI's answer]
-- **What I changed or rejected, and why:** [Your decisions in your own words]
-- **How I tested it:** [Which acceptance criteria you checked, and whether each passed]
-- **What I learned:** [One new thing you now understand]
+- What the AI suggested: Create a section container in index.html, store an array of product/outfit objects in script.js, and use a forEach loop to render responsive cards inside a CSS grid.
 
-EXAMPLE:
+- What I changed or rejected, and why: I split the Lookbook into two separate tabs (Outfit Ideas and Shop) so users can either pick pre-made outfits in one click or search and filter individual items by collection, category, and style. I also linked real .jpg product photos from our images/ folder instead of placeholder links.
 
-## Entry 3: Nov 20, 2026
-- **User story:** US1: View today's menu
-- **What I asked:** "Show me how to display my menu array as cards on app.html."
-- **What the AI suggested:** A forEach loop that builds the cards with innerHTML.
-- **What I changed or rejected, and why:** Renamed `.item-card` to `.menu-card` to match
-  my CSS. The AI forgot the empty menu case, so I asked for a hint and added a
-  "No dishes today yet" message myself.
-- **How I tested it:** AC1.1 passed (cards show name, photo, price). AC1.3 passed
-  after my fix (empty message shows).
-- **What I learned:** forEach runs the same code once for every item in an array.
+- How I tested it: Opened index.html using Live Server, tested switching between the Outfit Ideas and Shop tabs, verified all product images loaded properly, and checked that filtering with no matches shows "No products found".
 
-Minimum of 5 meaningful AI logs.
--->
+- What I learned: I learned how Array.filter() and forEach() dynamically update the DOM based on dropdown and search inputs, and that image file paths must match the exact filenames in the images/ folder.
 
-## Entry 1: [Date]
-- **User story:** US1:View Fashion Lookbook
-- **What I asked:** how to create a fashion lookbook that displays different outfit ideas using HTML and CSS SCRIPT.JS OF OUR User story: View Fashion Lookbook
-- **What the AI suggested:**Plan for Fashion Lookbook (4 Steps)
-HTML container (index.html): Add a heading and an empty container (like a <section> or <div> with a clear id) where JavaScript will render the outfit cards.
+# Entry 2: November 26, 2026
 
-JavaScript outfit data & render function (script.js): Store an array of outfit objects (title, style/occasion, pieces, and image info) and write a function that builds and displays each outfit card inside the container.
+- User story: US2: Outfit Builder (Mix and Match Clothing Pieces)
 
-Responsive card grid (styles.css): Style the lookbook grid and cards so they look clean on phones and wider screens, with accessible alt text on images.
+- What I asked: How to build an interactive Outfit Builder where selected tops, bottoms, outerwear, and accessories stay visible on the side while the user browses items.
 
-**Test & log:**Plan for Fashion Lookbook (4 Steps)
-HTML container (index.html): Add a heading and an empty container (like a <section> or <div> with a clear id) where JavaScript will render the outfit cards.
+- What the AI suggested: Use a JavaScript object (selectedOutfit) keyed by clothing category to store selected item IDs, and render a sticky summary panel on the left using position: sticky in CSS.
 
-JavaScript outfit data & render function (script.js): Store an array of outfit objects (title, style/occasion, pieces, and image info) and write a function that builds and displays each outfit card inside the container.
+- What I changed or rejected, and why: Instead of allowing multiple tops or bottoms at the same time, I structured selectedOutfit with fixed slots (tops, bottoms, outerwear, accessories) so selecting a new piece in the same category cleanly swaps it out. I also added a live total calculator and disabled the Checkout Outfit button when no items are selected.
 
-Responsive card grid (styles.css): Style the lookbook grid and cards so they look clean on phones and wider screens, with accessible alt text on images.
+- How I tested it: Selected items from different categories, swapped a top with another top to verify only that slot changed, removed an individual piece, and checked that the total price updated accurately.
 
-Test & log: Open the page on desktop and phone viewports to verify all outfit ideas render properly, commit to GitHub, and record an entry in ai-log.md.
+- What I learned: Storing state in a structured JavaScript object makes it much easier to swap, remove, and calculate totals for specific outfit categories without reloading the page.
 
-- **What I changed or rejected, and why:** I decided to use a simple and clean layout so users can easily browse different outfit inspirations.
-- **How I tested it:** I opened the page using Live Server and checked if the outfit images and descriptions displayed properly.
-- **What I learned:** I learned how HTML and CSS can be used together to create an organized fashion lookbook and It will not display the picture unless we attach an image.
+# Entry 3: November 28, 2026
+
+- User story: US3: Product Details with Size Guide & Stock Indicators
+
+- What I asked: How to display a product details view with selectable color swatches, sizes, stock availability, and a pop-up size guide modal.
+
+- What the AI suggested: Render a dynamic product detail container when clicking "View Product" and toggle a .hidden CSS class on a modal element when clicking the Size Guide button.
+
+- What I changed or rejected, and why: I added logic to disable out-of-stock sizes and prevent adding items to the cart if no size is selected (for clothing with sizes) or if stock reaches zero. I also styled the Size Guide modal as a clean measurement table (S, M, L, XL for Chest, Waist, and Hip).
+
+- ow I tested it: Clicked View Product on several items, switched color swatches and sizes, opened and closed the Size Guide modal, and verified that out-of-stock buttons are disabled.
+
+- What I learned: Using data-* attributes with event delegation on document lets dynamically generated buttons (like swatches, sizes, and modal triggers) work reliably without re-attaching event listeners.
+
+# Entry 4: November 29, 2026
+
+- User story: US4: Shopping Cart & Demo Checkout Summary
+
+- What I asked: How to save shopping cart items across page reloads and allow users to adjust item quantities before checking out.
+
+- What the AI suggested: Store the cart array in localStorage as JSON, update the navbar badge count whenever items change, and render quantity + and − buttons.
+
+- What I changed or rejected, and why: I prevented users from increasing item quantities beyond the product's available stock value and added a toast notification (showToast) for feedback. I also organized the Cart page into Cart and Checkout tabs so users can review delivery fees (₱100) and place a demo order cleanly.
+
+- How I tested it: Added outfits and single items to the cart, refreshed the browser to confirm localStorage kept the items, tested +/−/Remove controls, and completed a demo checkout.
+
+- What I learned: JSON.stringify() and JSON.parse() allow complex arrays of cart objects (with ID, color, size, and quantity) to persist in localStorage.
+
+# Entry 5: November 30, 2026
+
+- User story: US5: Personalized Username Entry & Light/Dark Theme Settings
+
+- What I asked: How to create a welcome entry screen (app.html) that asks for a username before opening index.html, plus a Light/Dark mode toggle in Settings.
+
+- What the AI suggested: Validate the username input on app.html, save it to localStorage, redirect to index.html, and toggle a .dark-theme class on <body> using CSS custom properties (:root).
+
+- What I changed or rejected, and why: I added a redirect check (loadUsername()) so anyone opening index.html without a saved username is automatically guided to app.html, and added a Change User button in the header and Settings page so users can update or switch names anytime.
+
+- How I tested it: Cleared localStorage and opened index.html to verify it redirected to app.html, tested submitting a blank username to confirm the error message appeared, logged in, and toggled between Light and Dark themes.
+
+- What I learned: CSS variables (--bg, --surface, --text) make implementing a consistent Light and Dark theme across multiple pages and components clean and maintainable.
