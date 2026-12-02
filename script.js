@@ -497,7 +497,7 @@ const products = [
 {
     id: 73,
     name: "Snapback Cap",
-    gender: ["male"],
+    gender: ["maleb"],
     category: "accessories",
     style: "urban",
     colors: ["blue", "red", "black"],
@@ -510,7 +510,7 @@ const products = [
 {
     id: 74,
     name: "Knitted Beanie",
-    gender: ["male"],
+    gender: ["boys"],
     category: "accessories",
     style: "streetwear",
     colors: ["black", "gray", "brown"],
