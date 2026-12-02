@@ -77,7 +77,7 @@ const products = [
     description: "A simple red shirt for casual outfits.",
   },
   {
-    id: 60,
+    id: 6,
     name: "Off-Shoulder Crop Top",
     gender: ["female"],
     category: "tops",
@@ -90,7 +90,7 @@ const products = [
     description: "A floff-shoulder-topattering off-shoulder crop top that creates a chic and confident look.",
 },
 {
-    id: 61,
+    id: 7,
     name: "Halter Neck Top",
     gender: ["female"],
     category: "tops",
@@ -103,7 +103,7 @@ const products = [
     description: "A fashionable halter neck top perfect for stylish outings and parties.",
 },
 {
-    id: 61,
+    id: 8,
     name: "Halter Neck Top",
     gender: ["female"],
     category: "tops",
@@ -116,7 +116,7 @@ const products = [
     description: "A fashionable halter neck top perfect for stylish outings and parties.",
 },
 {
-    id: 62,
+    id: 9,
     name: "Bodycon Crop Top",
     gender: ["female"],
     category: "tops",
@@ -129,7 +129,7 @@ const products = [
     description: "A fitted crop top that adds a bold and fashionable touch to any outfit.",
 },
 {
-    id: 63,
+    id: 10,
     name: "Lace Corset Top",
     gender: ["female"],
     category: "tops",
@@ -142,7 +142,7 @@ const products = [
     description: "An elegant lace corset-style top designed for a classy and confident look.",
 },
 {
-    id: 60,
+    id: 11,
     name: "Off-Shoulder Crop Top",
     gender: ["female"],
     category: "tops",
@@ -155,7 +155,7 @@ const products = [
     description: "A flattering off-shoulder crop top that creates a chic and confident look.",
 },
   {
-    id: 6,
+    id: 12,
     name: "Black Straight Pants",
     gender: ["female", "unisex"],
     category: "bottoms",
@@ -168,7 +168,7 @@ const products = [
     description: "Straight black pants that pair with almost any top.",
   },
   {
-    id: 7,
+    id: 13,
     name: "Beige Relaxed Pants",
     gender: ["female", "unisex"],
     category: "bottoms",
@@ -181,7 +181,7 @@ const products = [
     description: "Relaxed beige pants for comfortable everyday styling.",
   },
   {
-    id: 8,
+    id: 14,
     name: "Brown Casual Pants",
     gender: ["female", "unisex"],
     category: "bottoms",
@@ -194,7 +194,7 @@ const products = [
     description: "Warm brown pants for casual and weekend looks.",
   },
   {
-    id: 9,
+    id: 15,
     name: "Gray Everyday Pants",
     gender: ["female", "unisex"],
     category: "bottoms",
@@ -207,7 +207,7 @@ const products = [
     description: "A neutral gray pair for easy outfit matching.",
   },
   {
-    id: 47,
+    id: 16,
     name: "Denim Shorts",
     gender: ["boys"],
     category: "bottoms",
@@ -220,7 +220,7 @@ const products = [
     description: "Casual denim shorts that provide comfort and style for warm days.",
 },
  {
-    id: 47,
+    id: 17,
     name: "Denim Shorts",
     gender: ["boys"],
     category: "bottoms",
@@ -233,7 +233,7 @@ const products = [
     description: "Casual denim shorts that provide comfort and style for warm days.",
 },
  {
-    id: 47,
+    id: 18,
     name: "Denim Shorts",
     gender: ["boys"],
     category: "bottoms",
@@ -246,7 +246,7 @@ const products = [
     description: "Casual denim shorts that provide comfort and style for warm days.",
 },
 {
-    id: 58,
+    id: 19,
     name: "Long Maxi Skirt",
     gender: ["female", "unisex"],
     category: "bottoms",
@@ -259,7 +259,7 @@ const products = [
     description: "A flowy maxi skirt perfect for relaxed, comfortable, and stylish looks.",
 },
 {
-    id: 59,
+    id: 20,
     name: "Bodycon Skirt",
     gender: ["female", "unisex" ],
     category: "bottoms",
@@ -272,7 +272,7 @@ const products = [
     description: "A sleek fitted skirt that adds a chic touch to modern outfits.",
 },
 {
-    id: 57,
+    id: 22,
     name: "Floral Midi Skirt",
     gender: ["female", "unisex"],
     category: "bottoms",
@@ -285,7 +285,7 @@ const products = [
     description: "A lovely floral midi skirt that creates a soft and feminine outfit.",
 },
 {
-    id: 57,
+    id: 23,
     name: "Floral Midi Skirt",
     gender: ["female", "unisex"],
     category: "bottoms",
@@ -297,8 +297,34 @@ const products = [
     image: "images/floral-midi-skirt2.jpg",
     description: "A lovely floral midi skirt that creates a soft and feminine outfit.",
 },
+{
+    id: 24,
+    name: "Denim Shorts",
+    gender: ["female", "unisex"],
+    category: "bottoms",
+    style: "casual",
+    colors: ["blue", "black", "white"],
+    sizes: ["S", "M", "L", "XL"],
+    stock: 12,
+    price: 250,
+    image: "images/shortsF1.jpg",
+    description: "Stylish and comfortable denim shorts perfect for casual outings and everyday wear.",
+},
+{
+    id: 25,
+    name: "Denim Shorts",
+    gender: ["female", "unisex"],
+    category: "bottoms",
+    style: "casual",
+    colors: ["blue", "black", "white"],
+    sizes: ["S", "M", "L", "XL"],
+    stock: 12,
+    price: 250,
+    image: "images/shortsF.jpg",
+    description: "Stylish and comfortable denim shorts perfect for casual outings and everyday wear.",
+},
     {
-    id: 10,
+    id: 26,
     name: "Classic Red Shirt",
     gender: [ "boys"],
     category: "tops",
@@ -311,7 +337,7 @@ const products = [
     description: "A simple red shirt for casual outfits.",
   },
    {
-    id: 11,
+    id: 27,
     name: "Classic Red Shirt",
     gender: [ "boys"],
     category: "tops",
@@ -324,7 +350,7 @@ const products = [
     description: "A simple red shirt for casual outfits.",
   },
    {
-    id: 12,
+    id: 28,
     name: "Classic Red Shirt",
     gender: [ "boys"],
     category: "tops",
@@ -337,7 +363,7 @@ const products = [
     description: "A simple red shirt for casual outfits.",
   },
    {
-    id: 13,
+    id: 29,
     name: "Classic Red Shirt",
     gender: [ "boys"],
     category: "tops",
@@ -350,7 +376,7 @@ const products = [
     description: "A simple red shirt for casual outfits.",
   },
    {
-    id: 14,
+    id: 30,
     name: "Classic Red Shirt",
     gender: [ "boys"],
     category: "tops",
@@ -363,7 +389,7 @@ const products = [
     description: "A simple red shirt for casual outfits.",
   },
   {
-    id: 15,
+    id: 31,
     name: "Jacket",
     gender: ["female", "boys", "unisex"],
     category: "outerwear",
@@ -376,7 +402,7 @@ const products = [
     description: "A timeless jacket that gives outfits a bold and fashionable look.",
 },
 {
-    id: 16,
+    id: 32,
     name: "Jacket",
     gender: ["female"],
     category: "outerwear",
@@ -390,7 +416,7 @@ const products = [
 },
 
 {
-    id: 17,
+    id: 33,
     name: "Windbreaker",
     gender: [ "boys", "unisex"],
     category: "outerwear",
@@ -403,7 +429,7 @@ const products = [
     description: "A lightweight windbreaker ideal for outdoor activities and casual wear.",
 },
 {
-    id: 18,
+    id: 34,
     name: "Windbreaker",
     gender: ["female", "unisex"],
     category: "outerwear",
@@ -416,7 +442,7 @@ const products = [
     description: "A lightweight windbreaker ideal for outdoor activities and casual wear.",
 },
 {
-    id: 19,
+    id: 35,
     name: "Windbreaker",
     gender: ["female", "unisex"],
     category: "outerwear",
@@ -429,7 +455,7 @@ const products = [
     description: "A lightweight windbreaker ideal for outdoor activities and casual wear.",
 },
   {
-    id: 20,
+    id: 36,
     name: "Oversized Hoodie",
     gender: ["female", "boys", "unisex"],
     category: "outerwear",
@@ -442,7 +468,7 @@ const products = [
     description: "A comfortable oversized hoodie for a relaxed streetwear look.",
 },
  {
-    id: 21,
+    id: 37,
     name: "Cozy Cardigan",
     gender: ["female", "unisex"],
     category: "outerwear",
@@ -455,7 +481,7 @@ const products = [
     description: "A soft and cozy cardigan that adds warmth and style to any outfit.",
 },
 {
-    id: 22,
+    id: 38,
     name: "Cozy Cardigan",
     gender: ["female", "unisex"],
     category: "outerwear",
@@ -469,7 +495,7 @@ const products = [
 },
   {
     
-    id: 23,
+    id: 39,
     name: "Pink Mini Shoulder Bag",
     gender: ["female", "unisex"],
     category: "accessories",
@@ -482,7 +508,7 @@ const products = [
     description: "A cute pink mini shoulder bag perfect for everyday outfits.",
 },
 {
-    id: 68,
+    id: 40,
     name: "Hairband",
     gender: ["female"],
     category: "accessories",
@@ -495,7 +521,7 @@ const products = [
     description: "A soft hairband that gives your outfit a classy look.",
 },
 {
-    id: 73,
+    id: 41,
     name: "Snapback Cap",
     gender: ["maleb"],
     category: "accessories",
@@ -508,7 +534,7 @@ const products = [
     description: "A stylish snapback cap perfect for a modern and sporty look.",
 },
 {
-    id: 74,
+    id: 42,
     name: "Knitted Beanie",
     gender: ["boys"],
     category: "accessories",
@@ -521,7 +547,7 @@ const products = [
     description: "A comfortable knitted beanie that adds warmth and style to casual outfits.",
 },
  {
-    id: 24,
+    id: 43,
     name: "Classic Beige Handbag",
     gender: ["female", "unisex"],
     category: "accessories",
@@ -534,7 +560,7 @@ const products = [
     description: "An elegant beige handbag perfect for everyday use and casual outfits.",
 },
 {
-    id: 25,
+    id: 44,
     name: "Black Baseball Cap",
     gender: ["female", "boys", "unisex"],
     category: "accessories",
@@ -547,7 +573,7 @@ const products = [
     description: "A stylish baseball cap that adds a sporty touch to everyday outfits.",
 },
 {
-    id: 26,
+    id: 45,
     name: "Minimalist Bracelet",
     gender: ["boys"],
     category: "accessories",
@@ -560,7 +586,7 @@ const products = [
     description: "A simple and stylish bracelet designed for boys to complete their everyday look.",
 },
 {
-    id: 27,
+    id: 46,
     name: "Minimalist Bracelet",
     gender: ["boys"],
     category: "accessories",
@@ -573,7 +599,7 @@ const products = [
     description: "A simple and stylish bracelet designed for boys to complete their everyday look.",
 },
 {
-    id: 28,
+    id: 47,
     name: "Classic Brown Belt",
     gender: ["boys"],
     category: "accessories",
@@ -586,7 +612,7 @@ const products = [
     description: "A classic brown belt that completes casual and formal looks.",
 },
 {
-    id: 29,
+    id: 48,
     name: "Classic Brown Belt",
     gender: ["boys"],
     category: "accessories",
@@ -599,7 +625,7 @@ const products = [
     description: "A classic brown belt that completes casual and formal looks.",
 },
 {
-    id: 30,
+    id: 49,
     name: "Classic Brown Belt",
     gender: ["female", "unisex"],
     category: "accessories",
@@ -612,7 +638,7 @@ const products = [
     description: "A classic brown belt that completes casual and formal looks.",
 },
 {
-    id: 31,
+    id: 50,
     name: "Fashion Earrings",
     gender: ["female"],
     category: "accessories",
@@ -625,7 +651,7 @@ const products = [
     description: "Beautiful earrings that add a stylish finishing touch.",
 },
 {
-    id: 32,
+    id: 51,
     name: "Pearl Earrings",
     gender: ["female"],
     category: "accessories",
@@ -638,7 +664,7 @@ const products = [
     description: "Beautiful earrings that add a stylish finishing touch.",
 },
 {
-    id: 33,
+    id: 52,
     name: "Fashion Earrings",
     gender: ["female"],
     category: "accessories",
@@ -651,7 +677,7 @@ const products = [
     description: "Beautiful earrings that add a stylish finishing touch.",
 },
 {
-    id: 34,
+    id: 53,
     name: "Pearl Necklace",
     gender: ["female"],
     category: "accessories",
@@ -664,7 +690,7 @@ const products = [
     description: "A beautiful pearl necklace that adds a delicate touch to your outfit.",
 },
 {
-    id: 35,
+    id: 54,
     name: "Necklace",
     gender: ["female"],
     category: "accessories",
@@ -677,7 +703,7 @@ const products = [
     description: "A beautiful pearl necklace that adds a delicate touch to your outfit.",
 },
 {
-    id: 36,
+    id: 55,
     name: "Necklace",
     gender: ["female"],
     category: "accessories",
@@ -690,7 +716,7 @@ const products = [
     description: "A beautiful pearl necklace that adds a delicate touch to your outfit.",
 },
 {
-    id: 37,
+    id: 56,
     name: "Silver Wristwatch",
     gender: ["female", "unisex"],
     category: "accessories",
@@ -703,7 +729,7 @@ const products = [
     description: "A simple and elegant wristwatch for a polished everyday style.",
 },
 {
-    id: 52,
+    id: 57,
     name: "Retro Round Sunglasses",
     gender: ["female", "unisex"],
     category: "accessories",
@@ -716,7 +742,7 @@ const products = [
     description: "Retro round sunglasses that give outfits a unique vintage appearance.",
 },
 {
-    id: 53,
+    id: 58,
     name: "Square Frame Sunglasses",
     gender: ["female", "boys", "unisex"],
     category: "accessories",
@@ -729,7 +755,7 @@ const products = [
     description: "Trendy square-frame sunglasses that complete a fashionable streetwear look.",
 },
 {
-    id: 38,
+    id: 59,
     name: "Black Sunglasses",
     gender: ["female"],
     category: "accessories",
@@ -742,7 +768,7 @@ const products = [
     description: "Modern black sunglasses that add a fashionable finishing touch.",
 },
 {
-    id: 39,
+    id: 60,
     name: "White Canvas Tote Bag",
     gender: ["female", "boys", "unisex"],
     category: "accessories",
