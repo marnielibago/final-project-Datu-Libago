@@ -130,7 +130,7 @@ const products = [
   },
   {
     id: 20,
-    name: "Classic Leather Jacket",
+    name: "Jacket",
     gender: ["female", "boys", "unisex"],
     category: "outerwear",
     style: "edgy",
@@ -138,7 +138,7 @@ const products = [
     sizes: ["S", "M", "L", "XL"],
     stock: 4,
     price: 1800,
-    image: "images/leather-jacket.jpg",
+    image: "images/jacket.jpg",
     description: "A timeless leather jacket that gives outfits a bold and fashionable look.",
 },
   {
