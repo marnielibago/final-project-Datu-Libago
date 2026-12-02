@@ -66,7 +66,7 @@ const products = [
   {
     id: 5,
     name: "Classic Red Shirt",
-    gender: ["female","unisex"],
+    gender: ["female", "unisex"],
     category: "tops",
     style: "casual",
     colors: ["red", "black"],
@@ -87,9 +87,10 @@ const products = [
     stock: 10,
     price: 550,
     image: "images/off-shoulder-top.jpg",
-    description: "A floff-shoulder-topattering off-shoulder crop top that creates a chic and confident look.",
-},
-{
+    description:
+      "A floff-shoulder-topattering off-shoulder crop top that creates a chic and confident look.",
+  },
+  {
     id: 7,
     name: "Halter Neck Top",
     gender: ["female"],
@@ -100,9 +101,10 @@ const products = [
     stock: 8,
     price: 600,
     image: "images/halter-top.jpg",
-    description: "A fashionable halter neck top perfect for stylish outings and parties.",
-},
-{
+    description:
+      "A fashionable halter neck top perfect for stylish outings and parties.",
+  },
+  {
     id: 8,
     name: "Halter Neck Top",
     gender: ["female"],
@@ -113,9 +115,10 @@ const products = [
     stock: 8,
     price: 500,
     image: "images/halter-top1.jpg",
-    description: "A fashionable halter neck top perfect for stylish outings and parties.",
-},
-{
+    description:
+      "A fashionable halter neck top perfect for stylish outings and parties.",
+  },
+  {
     id: 9,
     name: "Bodycon Crop Top",
     gender: ["female"],
@@ -126,9 +129,10 @@ const products = [
     stock: 12,
     price: 510,
     image: "images/bodycon-top.jpg",
-    description: "A fitted crop top that adds a bold and fashionable touch to any outfit.",
-},
-{
+    description:
+      "A fitted crop top that adds a bold and fashionable touch to any outfit.",
+  },
+  {
     id: 10,
     name: "Lace Corset Top",
     gender: ["female"],
@@ -139,9 +143,10 @@ const products = [
     stock: 7,
     price: 950,
     image: "images/corset-top.jpg",
-    description: "An elegant lace corset-style top designed for a classy and confident look.",
-},
-{
+    description:
+      "An elegant lace corset-style top designed for a classy and confident look.",
+  },
+  {
     id: 11,
     name: "Off-Shoulder Crop Top",
     gender: ["female"],
@@ -152,8 +157,9 @@ const products = [
     stock: 10,
     price: 550,
     image: "images/off-shoulder-top2.jpg",
-    description: "A flattering off-shoulder crop top that creates a chic and confident look.",
-},
+    description:
+      "A flattering off-shoulder crop top that creates a chic and confident look.",
+  },
   {
     id: 12,
     name: "Black Straight Pants",
@@ -217,9 +223,10 @@ const products = [
     stock: 11,
     price: 550,
     image: "images/denim-shorts1.jpg",
-    description: "Casual denim shorts that provide comfort and style for warm days.",
-},
- {
+    description:
+      "Casual denim shorts that provide comfort and style for warm days.",
+  },
+  {
     id: 17,
     name: "Denim Shorts",
     gender: ["boys"],
@@ -230,9 +237,10 @@ const products = [
     stock: 11,
     price: 650,
     image: "images/denim-shorts2.jpg",
-    description: "Casual denim shorts that provide comfort and style for warm days.",
-},
- {
+    description:
+      "Casual denim shorts that provide comfort and style for warm days.",
+  },
+  {
     id: 18,
     name: "Denim Shorts",
     gender: ["boys"],
@@ -243,9 +251,10 @@ const products = [
     stock: 11,
     price: 540,
     image: "images/denim-shorts3.jpg",
-    description: "Casual denim shorts that provide comfort and style for warm days.",
-},
-{
+    description:
+      "Casual denim shorts that provide comfort and style for warm days.",
+  },
+  {
     id: 19,
     name: "Long Maxi Skirt",
     gender: ["female", "unisex"],
@@ -256,12 +265,13 @@ const products = [
     stock: 7,
     price: 450,
     image: "images/maxi-skirt.jpg",
-    description: "A flowy maxi skirt perfect for relaxed, comfortable, and stylish looks.",
-},
-{
+    description:
+      "A flowy maxi skirt perfect for relaxed, comfortable, and stylish looks.",
+  },
+  {
     id: 20,
     name: "Bodycon Skirt",
-    gender: ["female", "unisex" ],
+    gender: ["female", "unisex"],
     category: "bottoms",
     style: "chic",
     colors: ["black", "white", "gray"],
@@ -269,9 +279,10 @@ const products = [
     stock: 6,
     price: 300,
     image: "images/bodycon-skirt.jpg",
-    description: "A sleek fitted skirt that adds a chic touch to modern outfits.",
-},
-{
+    description:
+      "A sleek fitted skirt that adds a chic touch to modern outfits.",
+  },
+  {
     id: 22,
     name: "Floral Midi Skirt",
     gender: ["female", "unisex"],
@@ -282,9 +293,10 @@ const products = [
     stock: 9,
     price: 250,
     image: "images/floral-midi-skirt3.jpg",
-    description: "A lovely floral midi skirt that creates a soft and feminine outfit.",
-},
-{
+    description:
+      "A lovely floral midi skirt that creates a soft and feminine outfit.",
+  },
+  {
     id: 23,
     name: "Floral Midi Skirt",
     gender: ["female", "unisex"],
@@ -295,9 +307,10 @@ const products = [
     stock: 9,
     price: 290,
     image: "images/floral-midi-skirt2.jpg",
-    description: "A lovely floral midi skirt that creates a soft and feminine outfit.",
-},
-{
+    description:
+      "A lovely floral midi skirt that creates a soft and feminine outfit.",
+  },
+  {
     id: 24,
     name: "Denim Shorts",
     gender: ["female", "unisex"],
@@ -308,9 +321,10 @@ const products = [
     stock: 12,
     price: 250,
     image: "images/shortsF1.jpg",
-    description: "Stylish and comfortable denim shorts perfect for casual outings and everyday wear.",
-},
-{
+    description:
+      "Stylish and comfortable denim shorts perfect for casual outings and everyday wear.",
+  },
+  {
     id: 25,
     name: "Denim Shorts",
     gender: ["female", "unisex"],
@@ -321,12 +335,13 @@ const products = [
     stock: 12,
     price: 250,
     image: "images/shortsF.jpg",
-    description: "Stylish and comfortable denim shorts perfect for casual outings and everyday wear.",
-},
-    {
+    description:
+      "Stylish and comfortable denim shorts perfect for casual outings and everyday wear.",
+  },
+  {
     id: 26,
     name: "Classic Red Shirt",
-    gender: [ "boys"],
+    gender: ["boys"],
     category: "tops",
     style: "casual",
     colors: ["dirty white", "black"],
@@ -336,10 +351,10 @@ const products = [
     image: "images/shirt1.jpg",
     description: "A simple red shirt for casual outfits.",
   },
-   {
+  {
     id: 27,
     name: "Classic Red Shirt",
-    gender: [ "boys"],
+    gender: ["boys"],
     category: "tops",
     style: "casual",
     colors: ["red", "black"],
@@ -349,10 +364,10 @@ const products = [
     image: "images/shirt2.jpg",
     description: "A simple red shirt for casual outfits.",
   },
-   {
+  {
     id: 28,
     name: "Classic Red Shirt",
-    gender: [ "boys"],
+    gender: ["boys"],
     category: "tops",
     style: "casual",
     colors: ["red", "black"],
@@ -362,10 +377,10 @@ const products = [
     image: "images/shirt3.jpg",
     description: "A simple red shirt for casual outfits.",
   },
-   {
+  {
     id: 29,
     name: "Classic Red Shirt",
-    gender: [ "boys"],
+    gender: ["boys"],
     category: "tops",
     style: "casual",
     colors: ["red", "black"],
@@ -375,10 +390,10 @@ const products = [
     image: "images/shirt4.jpg",
     description: "A simple red shirt for casual outfits.",
   },
-   {
+  {
     id: 30,
     name: "Classic Red Shirt",
-    gender: [ "boys"],
+    gender: ["boys"],
     category: "tops",
     style: "casual",
     colors: ["red", "black"],
@@ -399,9 +414,10 @@ const products = [
     stock: 4,
     price: 1810,
     image: "images/jacket.jpg",
-    description: "A timeless jacket that gives outfits a bold and fashionable look.",
-},
-{
+    description:
+      "A timeless jacket that gives outfits a bold and fashionable look.",
+  },
+  {
     id: 32,
     name: "Jacket",
     gender: ["female"],
@@ -412,13 +428,14 @@ const products = [
     stock: 4,
     price: 1800,
     image: "images/jacket2.jpg",
-    description: "A timeless jacket that gives outfits a bold and fashionable look.",
-},
+    description:
+      "A timeless jacket that gives outfits a bold and fashionable look.",
+  },
 
-{
+  {
     id: 33,
     name: "Windbreaker",
-    gender: [ "boys", "unisex"],
+    gender: ["boys", "unisex"],
     category: "outerwear",
     style: "sporty",
     colors: ["blue", "black", "green"],
@@ -426,9 +443,10 @@ const products = [
     stock: 6,
     price: 1450,
     image: "images/windbreaker1.jpg",
-    description: "A lightweight windbreaker ideal for outdoor activities and casual wear.",
-},
-{
+    description:
+      "A lightweight windbreaker ideal for outdoor activities and casual wear.",
+  },
+  {
     id: 34,
     name: "Windbreaker",
     gender: ["female", "unisex"],
@@ -439,9 +457,10 @@ const products = [
     stock: 6,
     price: 1350,
     image: "images/windbreaker2.jpg",
-    description: "A lightweight windbreaker ideal for outdoor activities and casual wear.",
-},
-{
+    description:
+      "A lightweight windbreaker ideal for outdoor activities and casual wear.",
+  },
+  {
     id: 35,
     name: "Windbreaker",
     gender: ["female", "unisex"],
@@ -452,8 +471,9 @@ const products = [
     stock: 6,
     price: 1400,
     image: "images/windbreaker3.jpg",
-    description: "A lightweight windbreaker ideal for outdoor activities and casual wear.",
-},
+    description:
+      "A lightweight windbreaker ideal for outdoor activities and casual wear.",
+  },
   {
     id: 36,
     name: "Oversized Hoodie",
@@ -465,9 +485,10 @@ const products = [
     stock: 10,
     price: 950,
     image: "images/hoodie1.jpg",
-    description: "A comfortable oversized hoodie for a relaxed streetwear look.",
-},
- {
+    description:
+      "A comfortable oversized hoodie for a relaxed streetwear look.",
+  },
+  {
     id: 37,
     name: "Cozy Cardigan",
     gender: ["female", "unisex"],
@@ -478,9 +499,10 @@ const products = [
     stock: 9,
     price: 300,
     image: "images/cardigan1.jpg",
-    description: "A soft and cozy cardigan that adds warmth and style to any outfit.",
-},
-{
+    description:
+      "A soft and cozy cardigan that adds warmth and style to any outfit.",
+  },
+  {
     id: 38,
     name: "Cozy Cardigan",
     gender: ["female", "unisex"],
@@ -491,10 +513,10 @@ const products = [
     stock: 9,
     price: 370,
     image: "images/cardigan2.jpg",
-    description: "A soft and cozy cardigan that adds warmth and style to any outfit.",
-},
+    description:
+      "A soft and cozy cardigan that adds warmth and style to any outfit.",
+  },
   {
-    
     id: 39,
     name: "Pink Mini Shoulder Bag",
     gender: ["female", "unisex"],
@@ -506,8 +528,8 @@ const products = [
     price: 950,
     image: "images/bag-pink.jpg",
     description: "A cute pink mini shoulder bag perfect for everyday outfits.",
-},
-{
+  },
+  {
     id: 40,
     name: "Hairband",
     gender: ["female"],
@@ -519,8 +541,8 @@ const products = [
     price: 200,
     image: "images/hairband.jpg",
     description: "A soft hairband that gives your outfit a classy look.",
-},
-{
+  },
+  {
     id: 41,
     name: "Snapback Cap",
     gender: ["maleb"],
@@ -532,8 +554,8 @@ const products = [
     price: 450,
     image: "images/snapback-cap.jpg",
     description: "A stylish snapback cap perfect for a modern and sporty look.",
-},
-{
+  },
+  {
     id: 42,
     name: "Knitted Beanie",
     gender: ["boys"],
@@ -544,9 +566,10 @@ const products = [
     stock: 9,
     price: 350,
     image: "images/knitted-beanie.jpg",
-    description: "A comfortable knitted beanie that adds warmth and style to casual outfits.",
-},
- {
+    description:
+      "A comfortable knitted beanie that adds warmth and style to casual outfits.",
+  },
+  {
     id: 43,
     name: "Classic Beige Handbag",
     gender: ["female", "unisex"],
@@ -557,9 +580,10 @@ const products = [
     stock: 5,
     price: 1200,
     image: "images/bag-beige.jpg",
-    description: "An elegant beige handbag perfect for everyday use and casual outfits.",
-},
-{
+    description:
+      "An elegant beige handbag perfect for everyday use and casual outfits.",
+  },
+  {
     id: 44,
     name: "Black Baseball Cap",
     gender: ["female", "boys", "unisex"],
@@ -570,9 +594,10 @@ const products = [
     stock: 8,
     price: 450,
     image: "images/cap-black.jpg",
-    description: "A stylish baseball cap that adds a sporty touch to everyday outfits.",
-},
-{
+    description:
+      "A stylish baseball cap that adds a sporty touch to everyday outfits.",
+  },
+  {
     id: 45,
     name: "Minimalist Bracelet",
     gender: ["boys"],
@@ -583,9 +608,10 @@ const products = [
     stock: 10,
     price: 200,
     image: "images/bracelet1.jpg",
-    description: "A simple and stylish bracelet designed for boys to complete their everyday look.",
-},
-{
+    description:
+      "A simple and stylish bracelet designed for boys to complete their everyday look.",
+  },
+  {
     id: 46,
     name: "Minimalist Bracelet",
     gender: ["boys"],
@@ -596,9 +622,10 @@ const products = [
     stock: 10,
     price: 270,
     image: "images/bracelet2.jpg",
-    description: "A simple and stylish bracelet designed for boys to complete their everyday look.",
-},
-{
+    description:
+      "A simple and stylish bracelet designed for boys to complete their everyday look.",
+  },
+  {
     id: 47,
     name: "Classic Brown Belt",
     gender: ["boys"],
@@ -610,8 +637,8 @@ const products = [
     price: 290,
     image: "images/belt1.jpg",
     description: "A classic brown belt that completes casual and formal looks.",
-},
-{
+  },
+  {
     id: 48,
     name: "Classic Brown Belt",
     gender: ["boys"],
@@ -623,8 +650,8 @@ const products = [
     price: 300,
     image: "images/belt2.jpg",
     description: "A classic brown belt that completes casual and formal looks.",
-},
-{
+  },
+  {
     id: 49,
     name: "Classic Brown Belt",
     gender: ["female", "unisex"],
@@ -636,8 +663,8 @@ const products = [
     price: 550,
     image: "images/belt-brown.jpg",
     description: "A classic brown belt that completes casual and formal looks.",
-},
-{
+  },
+  {
     id: 50,
     name: "Fashion Earrings",
     gender: ["female"],
@@ -649,8 +676,8 @@ const products = [
     price: 250,
     image: "images/earrings1.jpg",
     description: "Beautiful earrings that add a stylish finishing touch.",
-},
-{
+  },
+  {
     id: 51,
     name: "Pearl Earrings",
     gender: ["female"],
@@ -662,8 +689,8 @@ const products = [
     price: 300,
     image: "images/earrings2.jpg",
     description: "Beautiful earrings that add a stylish finishing touch.",
-},
-{
+  },
+  {
     id: 52,
     name: "Fashion Earrings",
     gender: ["female"],
@@ -675,8 +702,8 @@ const products = [
     price: 310,
     image: "images/earrings3.jpg",
     description: "Beautiful earrings that add a stylish finishing touch.",
-},
-{
+  },
+  {
     id: 53,
     name: "Pearl Necklace",
     gender: ["female"],
@@ -687,9 +714,10 @@ const products = [
     stock: 12,
     price: 550,
     image: "images/necklace1.jpg",
-    description: "A beautiful pearl necklace that adds a delicate touch to your outfit.",
-},
-{
+    description:
+      "A beautiful pearl necklace that adds a delicate touch to your outfit.",
+  },
+  {
     id: 54,
     name: "Necklace",
     gender: ["female"],
@@ -700,9 +728,10 @@ const products = [
     stock: 12,
     price: 400,
     image: "images/necklace2.jpg",
-    description: "A beautiful pearl necklace that adds a delicate touch to your outfit.",
-},
-{
+    description:
+      "A beautiful pearl necklace that adds a delicate touch to your outfit.",
+  },
+  {
     id: 55,
     name: "Necklace",
     gender: ["female"],
@@ -713,9 +742,10 @@ const products = [
     stock: 12,
     price: 450,
     image: "images/necklace3.jpg",
-    description: "A beautiful pearl necklace that adds a delicate touch to your outfit.",
-},
-{
+    description:
+      "A beautiful pearl necklace that adds a delicate touch to your outfit.",
+  },
+  {
     id: 56,
     name: "Silver Wristwatch",
     gender: ["female", "unisex"],
@@ -726,9 +756,10 @@ const products = [
     stock: 4,
     price: 1500,
     image: "images/watch-silver.jpg",
-    description: "A simple and elegant wristwatch for a polished everyday style.",
-},
-{
+    description:
+      "A simple and elegant wristwatch for a polished everyday style.",
+  },
+  {
     id: 57,
     name: "Retro Round Sunglasses",
     gender: ["female", "unisex"],
@@ -739,9 +770,10 @@ const products = [
     stock: 9,
     price: 500,
     image: "images/sungl1.jpg",
-    description: "Retro round sunglasses that give outfits a unique vintage appearance.",
-},
-{
+    description:
+      "Retro round sunglasses that give outfits a unique vintage appearance.",
+  },
+  {
     id: 58,
     name: "Square Frame Sunglasses",
     gender: ["female", "boys", "unisex"],
@@ -752,9 +784,10 @@ const products = [
     stock: 11,
     price: 600,
     image: "images/square-sunglasses.jpg",
-    description: "Trendy square-frame sunglasses that complete a fashionable streetwear look.",
-},
-{
+    description:
+      "Trendy square-frame sunglasses that complete a fashionable streetwear look.",
+  },
+  {
     id: 59,
     name: "Black Sunglasses",
     gender: ["female"],
@@ -765,9 +798,10 @@ const products = [
     stock: 7,
     price: 650,
     image: "images/sunglasses-black.jpg",
-    description: "Modern black sunglasses that add a fashionable finishing touch.",
-},
-{
+    description:
+      "Modern black sunglasses that add a fashionable finishing touch.",
+  },
+  {
     id: 60,
     name: "White Canvas Tote Bag",
     gender: ["female", "boys", "unisex"],
@@ -778,9 +812,49 @@ const products = [
     stock: 9,
     price: 500,
     image: "images/tote-white.jpg",
-    description: "A lightweight canvas tote bag for carrying everyday essentials.",
-},
+    description:
+      "A lightweight canvas tote bag for carrying everyday essentials.",
+  },
 ];
+
+/* ==========================================
+   INVENTORY STORAGE
+   Product stock is saved after a confirmed order.
+   Adding an item to the cart does not reserve or reduce stock.
+========================================== */
+const INVENTORY_STORAGE_KEY = "modeMatchInventory";
+
+function loadInventory() {
+  let savedInventory = {};
+
+  try {
+    savedInventory = JSON.parse(
+      localStorage.getItem(INVENTORY_STORAGE_KEY) || "{}",
+    );
+  } catch (error) {
+    console.warn(
+      "Saved inventory could not be loaded. Using default stock.",
+      error,
+    );
+  }
+
+  products.forEach(function (product) {
+    const savedStock = savedInventory && savedInventory[product.id];
+    if (Number.isInteger(savedStock) && savedStock >= 0) {
+      product.stock = savedStock;
+    }
+  });
+}
+
+function saveInventory() {
+  const inventory = {};
+  products.forEach(function (product) {
+    inventory[product.id] = product.stock;
+  });
+  localStorage.setItem(INVENTORY_STORAGE_KEY, JSON.stringify(inventory));
+}
+
+loadInventory();
 
 /* ==========================================
    2. APP STATE
@@ -814,6 +888,49 @@ function getProduct(id) {
 
 function saveCart() {
   localStorage.setItem("modeMatchCart", JSON.stringify(cart));
+}
+
+function getCartQuantity(productId) {
+  return cart.reduce(function (total, item) {
+    return (
+      total + (item.id === Number(productId) ? Number(item.quantity) || 0 : 0)
+    );
+  }, 0);
+}
+
+function getCartStockIssues() {
+  const requestedQuantities = {};
+
+  cart.forEach(function (item) {
+    const productId = Number(item.id);
+    requestedQuantities[productId] =
+      (requestedQuantities[productId] || 0) + (Number(item.quantity) || 0);
+  });
+
+  return Object.keys(requestedQuantities)
+    .map(function (productId) {
+      const product = getProduct(productId);
+      const requested = requestedQuantities[productId];
+
+      if (!product) {
+        return {
+          productName: "An unavailable product",
+          requested: requested,
+          available: 0,
+        };
+      }
+
+      if (requested > product.stock) {
+        return {
+          productName: product.name,
+          requested: requested,
+          available: product.stock,
+        };
+      }
+
+      return null;
+    })
+    .filter(Boolean);
 }
 
 function getProductColor(product) {
@@ -1094,7 +1211,7 @@ function renderProductDetails() {
                 <button class="primary-button" data-detail-add-cart="${product.id}" ${outOfStock ? "disabled" : ""}>
                     ${outOfStock ? "Unavailable" : "Add to Cart"}
                 </button>
-                <button class="secondary-button" data-detail-add-outfit="${product.id}">Add to Outfit</button>
+                <button class="secondary-button" data-detail-add-outfit="${product.id}" ${outOfStock ? "disabled" : ""}>Add to Outfit</button>
             </div>
         </div>
     `;
@@ -1107,6 +1224,10 @@ function renderProductDetails() {
 function addToOutfit(productId) {
   const product = getProduct(productId);
   if (!product) return;
+  if (product.stock <= 0) {
+    showToast("This product is out of stock.");
+    return;
+  }
 
   selectedOutfit[product.category] = {
     id: product.id,
@@ -1137,14 +1258,18 @@ function renderBuilderProducts() {
     const selected =
       selectedOutfit[product.category] &&
       selectedOutfit[product.category].id === product.id;
+    const outOfStock = product.stock <= 0;
     container.innerHTML += `
             <article class="builder-product">
                 <img src="${product.image}" alt="${product.name}">
                 <div class="builder-product-content">
                     <h3>${product.name}</h3>
                     <p>₱${formatPrice(product.price)}</p>
-                    <button class="${selected ? "selected" : ""}" data-add-outfit="${product.id}">
-                        ${selected ? "Selected ✓" : "Select Item"}
+                    <p class="stock-label ${outOfStock ? "out-of-stock" : ""}">
+                        ${outOfStock ? "Out of Stock" : "Available stock: " + product.stock}
+                    </p>
+                    <button class="${selected ? "selected" : ""}" data-add-outfit="${product.id}" ${outOfStock ? "disabled" : ""}>
+                        ${outOfStock ? "Unavailable" : selected ? "Selected ✓" : "Select Item"}
                     </button>
                 </div>
             </article>
@@ -1211,16 +1336,24 @@ function clearOutfit() {
 function checkoutOutfit() {
   const categories = ["tops", "bottoms", "outerwear", "accessories"];
   let added = 0;
+  const unavailable = [];
 
   categories.forEach(function (category) {
     const selection = selectedOutfit[category];
     if (!selection) return;
 
+    const product = getProduct(selection.id);
+    if (!product || getCartQuantity(product.id) >= product.stock) {
+      unavailable.push(product ? product.name : "Unavailable item");
+      return;
+    }
+
+    const size = product.sizes[0] || "";
     const existing = cart.find(function (item) {
       return (
-        item.id === selection.id &&
+        item.id === product.id &&
         item.color === selection.color &&
-        item.size === (getProduct(selection.id).sizes[0] || "")
+        item.size === size
       );
     });
 
@@ -1228,21 +1361,36 @@ function checkoutOutfit() {
       existing.quantity += 1;
     } else {
       cart.push({
-        id: selection.id,
+        id: product.id,
         color: selection.color,
-        size: getProduct(selection.id).sizes[0] || "",
+        size: size,
         quantity: 1,
       });
     }
     added++;
   });
 
+  if (added === 0) {
+    showToast(
+      unavailable.length
+        ? "No selected outfit items have additional stock available."
+        : "Select an outfit item first.",
+    );
+    return;
+  }
+
   saveCart();
   updateCartCount();
   showPage("cart");
   currentCartTab = "cart";
   switchCartTab("cart");
-  showToast(added + " outfit item(s) added to your cart.");
+
+  const message = added + " outfit item(s) added to your cart.";
+  showToast(
+    unavailable.length
+      ? message + " Some unavailable items were skipped."
+      : message,
+  );
 }
 
 /* ==========================================
@@ -1269,11 +1417,12 @@ function addToCart(productId, color, size) {
     );
   });
 
+  if (getCartQuantity(product.id) >= product.stock) {
+    showToast("You have reached the available stock.");
+    return;
+  }
+
   if (existing) {
-    if (existing.quantity >= product.stock) {
-      showToast("You have reached the available stock.");
-      return;
-    }
     existing.quantity++;
   } else {
     cart.push({
@@ -1373,9 +1522,10 @@ function updateCartItem(id, color, size, action) {
   if (!item) return;
 
   const product = getProduct(id);
+  if (!product) return;
 
   if (action === "increase") {
-    if (item.quantity < product.stock) item.quantity++;
+    if (getCartQuantity(id) < product.stock) item.quantity++;
     else showToast("No more stock available.");
   }
 
@@ -1428,6 +1578,7 @@ function switchCartTab(tabName) {
 function renderCheckout() {
   const panel = document.getElementById("checkout-panel");
   const totals = cartTotals();
+  const stockIssues = getCartStockIssues();
 
   if (cart.length === 0) {
     panel.innerHTML = `
@@ -1447,6 +1598,7 @@ function renderCheckout() {
                 ${cart
                   .map(function (item) {
                     const product = getProduct(item.id);
+                    if (!product) return "";
                     return `
                         <div class="checkout-item">
                             <img src="${product.image}" alt="${product.name}">
@@ -1463,10 +1615,27 @@ function renderCheckout() {
 
             <div class="checkout-summary">
                 <h2>Summary</h2>
+                ${
+                  stockIssues.length
+                    ? `
+                    <div class="stock-warning" role="alert">
+                        <strong>Stock needs attention</strong>
+                        <ul>
+                            ${stockIssues
+                              .map(function (issue) {
+                                return `<li>${issue.productName}: requested ${issue.requested}, available ${issue.available}</li>`;
+                              })
+                              .join("")}
+                        </ul>
+                        <span>Return to your cart and adjust the quantities before placing your order.</span>
+                    </div>
+                `
+                    : ""
+                }
                 <div class="summary-row"><span>Subtotal</span><strong>₱${formatPrice(totals.subtotal)}</strong></div>
                 <div class="summary-row"><span>Estimated Delivery &amp; Handling</span><strong>₱${formatPrice(totals.delivery)}</strong></div>
                 <div class="summary-row total"><span>Total</span><strong>₱${formatPrice(totals.total)}</strong></div>
-                <button id="place-order-button" class="primary-button full-button">Place Demo Order</button>
+                <button id="place-order-button" class="primary-button full-button" ${stockIssues.length ? "disabled" : ""}>Place Demo Order</button>
                 <button class="secondary-button full-button" data-cart-tab="cart">Back to Cart</button>
             </div>
         </div>
@@ -1474,21 +1643,53 @@ function renderCheckout() {
 }
 
 function placeDemoOrder() {
+  if (cart.length === 0) {
+    showToast("Your cart is empty.");
+    renderCheckout();
+    return;
+  }
+
+  // Recheck inventory at the moment the order is submitted.
+  const stockIssues = getCartStockIssues();
+  if (stockIssues.length > 0) {
+    renderCheckout();
+    showToast(
+      "Some items no longer have enough stock. Please review your cart.",
+    );
+    return;
+  }
+
   const totals = cartTotals();
   const panel = document.getElementById("checkout-panel");
+
+  // Deduct the purchased quantities from inventory.
+  cart.forEach(function (item) {
+    const product = getProduct(item.id);
+    if (product) {
+      product.stock -= item.quantity;
+    }
+  });
+  saveInventory();
+
+  // Empty and persist the cart only after inventory has been updated.
+  cart = [];
+  saveCart();
+  updateCartCount();
+
+  // Refresh all product views so the reduced stock appears immediately.
+  renderShop();
+  renderBuilderProducts();
+  if (selectedProductId !== null) renderProductDetails();
 
   panel.innerHTML = `
         <div class="confirmation">
             <h2>Order Confirmed</h2>
             <p>Your Mode Match demo order has been placed.</p>
             <p><strong>Total: ₱${formatPrice(totals.total)}</strong></p>
+            <p class="confirmation-note">Inventory has been updated with your purchased quantities.</p>
             <button class="primary-button" data-page="lookbook">Continue Shopping</button>
         </div>
     `;
-
-  cart = [];
-  saveCart();
-  updateCartCount();
 }
 
 /* ==========================================
