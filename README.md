@@ -1,147 +1,53 @@
 # Mode Match
 
-**Mode Match** is a front-end fashion styling and shopping application. It helps users discover clothing, explore outfit inspiration, mix and match products, save favorites, and complete a simulated shopping checkout.
-
-The project is built for educational purposes using HTML, CSS, JavaScript, and browser `localStorage`. It does not use a backend, online database, real payment gateway, or courier API.
+Mode Match is a responsive fashion shopping app that lets users explore outfit ideas, customize looks, save favorites, shop clothing, and manage their accounts, profiles, carts, and orders.
 
 ## Problem
 
-Finding clothing that matches a personal style, color preference, size, and occasion can take time. Many shopping pages also present individual products without a simple way to preview coordinated outfits.
+Choosing an appropriate outfit for everyday activities and different occasions can be challenging, especially for individuals who struggle to combine clothing pieces or select matching colors. Many people spend excessive time searching through their closets or browsing multiple websites for outfit inspiration, while traditional online clothing stores focus on selling standalone items without showing shoppers how to style them into complete, coordinated outfits. Customers may also find it inconvenient to manage their shopping details, delivery information, and saved items in separate places.
 
 ## Target Users
 
-People who want a simple way to browse fashion products, explore outfit ideas, create combinations, and keep track of demo purchases.
+- Students: College students who need quick outfit inspiration and want to create stylish, everyday combinations from available clothing pieces.
+
+- Trendsetters: Fashion-conscious trend explorers who want to organize outfit ideas, save favorite products, and discover clothing that matches their preferred aesthetic.
+
+- Shoppers: Everyday online buyers who want to see how individual items pair together, verify sizing and stock availability, manage delivery details, and purchase coordinated outfits in one place.
 
 ## Solution
 
-Mode Match combines a searchable clothing catalog, an Outfit Builder, an Outfit Ideas Lookbook, a wishlist, a customer profile, a saved delivery address book, an account-specific cart, and a simulated order history in one responsive website.
+Mode Match is a responsive, browser-based fashion styling and shopping application accessible through desktop, tablet, and mobile browsers without requiring software installation. Users can explore curated outfit inspirations, browse and filter clothing products, customize outfit combinations, check size guides and stock availability, and shop for coordinated outfits in one place. The application includes a login and registration system, customer profiles, editable delivery addresses, a wishlist, account-specific shopping carts, and an order history. 
 
-## Main Features
+## Main Feature
 
-### Account and profile
-- Register and log in with a username or email address.
-- Password rules: at least 8 characters, one uppercase letter, one lowercase letter, and one number; special characters are not allowed.
-- Passwords are salted and derived with the browser Web Crypto API before they are saved.
-- Edit full name, username, email, mobile number, and profile picture.
-- Save multiple delivery addresses and choose a default address.
-- Change the account password or delete the local account.
-
-### Fashion discovery and styling
-- Browse Women, Men, and Unisex collections.
-- Search and filter products by collection, category, and style.
-- View product photographs, descriptions, colors, sizes, price, and stock.
-- Use the Size Guide.
-- Browse Outfit Ideas and load a suggested outfit into the Outfit Builder.
-- Build an outfit from tops, bottoms, outerwear, and accessories.
-
-### Shopping and orders
-- Save products to a personal wishlist.
-- Keep a separate cart for each registered account.
-- Change item quantities or remove items from the redesigned shopping bag.
-- Checkout is blocked until a valid mobile number and saved delivery address are available.
-- Each completed demo order stores a snapshot of its items and delivery details.
-- Inventory is shared across accounts and stock is deducted only after a valid order is saved.
-- View order history and advance simulated order status through Pending, Processing, Shipped, and Delivered.
-
-### Settings
-- Switch between Light and Dark themes.
-- Toggle compact product cards and shopping update preferences.
-- Export account data as a JSON backup.
-- Restore default appearance and display preferences.
+- Outfit Styling Tool (Outfit Builder): Enables users to mix and match different clothing pieces—including tops, bottoms, outerwear, and accessories—in an interactive workspace. Users can select, swap, or remove individual items, preview their outfit selections, view the combined price, and send the completed outfit directly to the shopping cart.
 
 ## Pages
 
-- **Login / Register (`app.html`)** — browser-only account creation and sign-in.
-- **Home (`index.html`)** — store introduction and collection shortcuts.
-- **Lookbook** — Outfit Ideas and the Shop catalog.
-- **Product Details** — product variations, stock, and size guide.
-- **Outfit Builder** — mix and match a coordinated look.
-- **Wishlist** — saved favorite products.
-- **Cart / Checkout** — account-specific shopping bag and delivery validation.
-- **My Orders** — saved purchases and simulated order status.
-- **My Profile** — personal information, profile picture, and delivery address book.
-- **Settings** — appearance, preferences, password change, data export, and account deletion.
-- **About** — project information and team.
+- Login and Register (app.html – Account Access): Provides the entry point to Mode Match where users can create an account or log in using their username or email address and password. Registration collects a full name, username, and email address. Passwords must contain at least eight characters, one uppercase letter, one lowercase letter, and one number, with no special characters. Passwords are salted and hashed in the browser before being stored. The page also includes password visibility controls and a keep-signed-in option.
 
-## Project Structure
+- Homepage (index.html – Home): Features the “Your Style. Your Match.” introduction and the “Fashion that matches you.” showcase, with quick-action buttons for Start Shopping and Build an Outfit. It also presents Women, Men, and Unisex collection shortcuts.
 
-```text
-MODE-MATCH/
-├── app.html
-├── index.html
-├── README.md
-├── acceptance-criteria.md
-├── user-story.md
-├── ai-log.md
-├── assets/
-│   └── brand/
-│       ├── default-avatar.svg
-│       └── mode-match-logo.webp              # Transparent MM brand mark
-├── images/                         # Existing product photographs
-├── css/
-│   ├── styles.css                  # CSS entry point
-│   ├── base.css                    # Original shared styles and theme variables
-│   ├── components.css              # Shared brand and UI components
-│   ├── responsive.css              # Tablet and mobile refinements
-│   └── pages/
-│       ├── auth.css
-│       ├── account.css
-│       └── cart.css
-└── js/
-    ├── auth.js                     # Login and registration page behavior
-    ├── app.js                      # Main shop and page behavior
-    ├── data/
-    │   └── products.js             # Original product catalog
-    └── modules/
-        ├── auth-core.js            # Password validation and account logic
-        └── storage.js              # LocalStorage helpers and migrations
-```
+- Lookbook and Product Details (index.html – Lookbook and Product Details): Includes two Lookbook tabs—Outfit Ideas and Shop. Outfit Ideas presents curated looks that users can load into the Outfit Builder, while Shop provides a product catalog with search and collection, category, and style filters. Product Details displays product photographs, descriptions, color choices, size selectors, prices, stock indicators, and an interactive Size Guide.
 
-## Brand Assets and Photo Credit
+- Outfit Builder (index.html – Outfit Builder): Allows users to create coordinated looks by selecting tops, bottoms, outerwear, and accessories. The selected outfit is previewed alongside the available products, with a live total price and an option to add the completed outfit to the cart.
 
-- The MM logo is the supplied artwork with its transparent background preserved and excess transparent canvas cropped.
-- The login-page fashion photograph is by **Nataliya Vaitkevich**, sourced from [Pexels — Woman Wearing a Trench Coat](https://www.pexels.com/photo/woman-wearing-a-trench-coat-4456710/) under the Pexels free photo license. The image is loaded from Pexels in the authentication page, so an internet connection is required for that decorative photo; the panel keeps a warm fallback background if it cannot load.
+- Wishlist (index.html – My Wishlist): Allows signed-in users to save favorite products, remove saved items, and add wishlist products to their shopping cart. Wishlist items are stored separately for each account.
 
-## How to Run
+- Cart and Checkout (index.html – Cart and Checkout): Provides a two-tab shopping bag. The Cart tab lets users review product images, selected colors and sizes, quantities, and item subtotals. The Checkout tab displays delivery information, selected address, order items, delivery fee, and total amount. Users must save a valid mobile number and delivery address in their profile before placing a demo order. A successful order is saved to the account's order history and the purchased quantities are deducted from the shared product inventory. No real payment is collected.
 
-1. Download or clone the project folder.
-2. Open the project in Visual Studio Code.
-3. Install or enable the **Live Server** extension.
-4. Right-click `app.html` and choose **Open with Live Server**.
-5. Register an account and then use the main Mode Match pages.
+- My Profile (index.html – Profile and Address Book): Allows users to update their full name, username, email address, and mobile number, as well as upload or change their profile picture. Users can add, edit, delete, and select a default delivery address, including Home, Work, or other saved addresses.
 
-Use a local web server such as Live Server or `localhost`. The project uses JavaScript modules and the Web Crypto API for password hashing; opening the pages directly as `file://` may prevent those browser features from working.
+- My Orders (index.html – Order History and Status): Displays a user's previous demo purchases, order details, delivery information, and total amount. Order status can be viewed through the simulated Pending, Processing, Shipped, and Delivered stages. This is an in-app demonstration and is not connected to a real courier service.
 
-## LocalStorage Data
+- Settings (index.html – Account and Preferences): Provides Light and Dark themes, compact product-card preferences, shopping update preferences, and an option to restore default appearance settings. Users can also change their password, export their account information as a JSON backup, and delete their local account.
 
-Mode Match saves data in the current browser only. The main keys are:
-
-- `mm_users_v1` — registered accounts and salted password hashes.
-- `mm_session_v1` — current signed-in account and session expiry.
-- `mm_profile_<userId>` — personal information and compressed profile picture.
-- `mm_addresses_<userId>` — delivery address book.
-- `mm_cart_<userId>` — account-specific cart.
-- `mm_orders_<userId>` — order history and delivery snapshots.
-- `mm_wishlist_<userId>` — account-specific favorite products.
-- `mm_settings_<userId>` — appearance and shopping preferences.
-- `mm_inventory_v1` — shared product inventory.
-
-A one-time migration copies the previous single-user cart, last order, and theme into the first registered account when those older values are present. The old values are retained as a recovery copy.
-
-## Educational Limitations
-
-- Accounts and saved information are available only in the browser where they were created. They do not synchronize between devices.
-- LocalStorage can be cleared by the user or browser. Export a JSON backup before clearing browser data.
-- Password hashing is included as a learning improvement, but browser-only authentication is not equivalent to server-side account security.
-- Email verification, password reset by email, payment processing, and actual delivery are not implemented.
-- Order status tracking is simulated within the project.
-- Uploaded profile pictures are compressed before being saved; browser storage has a limited capacity.
+- About (index.html – About Mode Match): Presents the project overview, explains the shopping and styling experience, and provides information about the project and its developers.
 
 ## Team
 
-- Aiza Mae L. Datu
-- Marnie O. Libago
+Aiza Mae L. Datu
+Marnie O. Libago
 
 ## Live Link
-
-- Add the published website URL here.
+- GITHUB ACTIONS: https://marnielibago.github.io/final-project-Datu-Libago/app.html

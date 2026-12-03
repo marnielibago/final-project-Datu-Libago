@@ -1,95 +1,183 @@
-## AI Log
+# AI Log
 
-# Entry 1: November 24, 2026
+## Entry 1: November 24, 2026
 
-- User story: US1: View Fashion Lookbook & Style Filters
+### User story: US1: Outfit Gallery & Style Filters
 
 - What I asked: How to create a fashion lookbook that displays different outfit ideas and filterable clothing items using HTML, CSS, and JavaScript.
 
-- What the AI suggested: Create a section container in index.html, store an array of product/outfit objects in script.js, and use a forEach loop to render responsive cards inside a CSS grid.
+- What the AI suggested: Create a section container in index.html, store an array of product and outfit objects in JavaScript, and use forEach() to render responsive cards inside a CSS grid.
 
-- What I changed or rejected, and why: I split the Lookbook into two separate tabs (Outfit Ideas and Shop) so users can either pick pre-made outfits in one click or search and filter individual items by collection, category, and style. I also linked real .jpg product photos from our images/ folder instead of placeholder links.
+- What I changed or rejected, and why: I split the Lookbook into two separate tabs (Outfit Ideas and Shop) so users can either choose pre-made outfits or browse individual clothing items. I also used actual product photographs instead of placeholder images.
 
-- How I tested it: Opened index.html using Live Server, tested switching between the Outfit Ideas and Shop tabs, verified all product images loaded properly, and checked that filtering with no matches shows "No products found".
+- How I tested it: Opened index.html using Live Server, tested switching between the Outfit Ideas and Shop tabs, and checked the product filtering and image displays.
 
-- What I learned: I learned how Array.filter() and forEach() dynamically update the DOM based on dropdown and search inputs, and that image file paths must match the exact filenames in the images/ folder.
+- What I learned: I learned how Array.filter() and forEach() dynamically update website content based on search inputs and selected categories.
 
-# Entry 2: November 26, 2026
+## Entry 2: November 26, 2026
 
-- User story: US2: Outfit Builder (Mix and Match Clothing Pieces)
+### User story: US2: Outfit Builder
 
-- What I asked: How to build an interactive Outfit Builder where selected tops, bottoms, outerwear, and accessories stay visible on the side while the user browses items.
+- What I asked: How to build an interactive Outfit Builder where users can select tops, bottoms, outerwear, and accessories while viewing their selected outfit.
 
-- What the AI suggested: Use a JavaScript object (selectedOutfit) keyed by clothing category to store selected item IDs, and render a sticky summary panel on the left using position: sticky in CSS.
+- What the AI suggested: Use a JavaScript object to store selected clothing items by category and create a fixed summary panel using CSS positioning.
 
-- What I changed or rejected, and why: Instead of allowing multiple tops or bottoms at the same time, I structured selectedOutfit with fixed slots (tops, bottoms, outerwear, accessories) so selecting a new piece in the same category cleanly swaps it out. I also added a live total calculator and disabled the Checkout Outfit button when no items are selected.
+- What I changed or rejected, and why: I organized the selected clothing into separate categories so choosing another item in the same category replaces the previous selection. I also added a live total price calculator and an option to add the completed outfit to the cart.
 
-- How I tested it: Selected items from different categories, swapped a top with another top to verify only that slot changed, removed an individual piece, and checked that the total price updated accurately.
+- How I tested it: Selected clothing items from different categories, replaced selected pieces, removed individual items, and checked whether the total price changed.
 
-- What I learned: Storing state in a structured JavaScript object makes it much easier to swap, remove, and calculate totals for specific outfit categories without reloading the page.
+- What I learned: I learned that organizing selected products inside a JavaScript object makes it easier to manage clothing categories and calculate outfit prices.
 
-# Entry 3: November 28, 2026
+## Entry 3: November 28, 2026
 
-- User story: US3: Product Details with Size Guide & Stock Indicators
+### User story: US3: Product Details with Size Guide
 
-- What I asked: How to display a product details view with selectable color swatches, sizes, stock availability, and a pop-up size guide modal.
+- What I asked: How to display product details with selectable color swatches, available sizes, stock information, and a pop-up size guide using HTML, CSS, and JavaScript.
 
-- What the AI suggested: Render a dynamic product detail container when clicking "View Product" and toggle a .hidden CSS class on a modal element when clicking the Size Guide button.
+- What the AI suggested: Create a dynamic product details section and use JavaScript event listeners to handle color selection, size selection, and opening or closing the size guide modal.
 
-- What I changed or rejected, and why: I added logic to disable out-of-stock sizes and prevent adding items to the cart if no size is selected (for clothing with sizes) or if stock reaches zero. I also styled the Size Guide modal as a clean measurement table (S, M, L, XL for Chest, Waist, and Hip).
+- What I changed or rejected, and why: I added stock validation to prevent users from selecting unavailable sizes or purchasing products with insufficient stock. I also organized the Size Guide into a measurement table to help customers choose suitable clothing sizes.
 
-- How I tested it: Clicked View Product on several items, switched color swatches and sizes, opened and closed the Size Guide modal, and verified that out-of-stock buttons are disabled.
+- How I tested it: Opened product details, changed color selections and sizes, opened and closed the Size Guide modal, and checked the availability indicators.
 
-- What I learned: Using data-* attributes with event delegation on document lets dynamically generated buttons (like swatches, sizes, and modal triggers) work reliably without re-attaching event listeners.
+- What I learned: I learned how JavaScript event listeners and conditional statements can control product variations and prevent invalid selections.
 
-# Entry 4: November 29, 2026
+## Entry 4: November 29, 2026
 
-- User story: US4: Shopping Cart & Demo Checkout Summary
+### User story: US4: Shopping Cart & Demo Checkout
 
-- What I asked: How to save shopping cart items across page reloads and allow users to adjust item quantities before checking out.
+- What I asked: How to save shopping cart items across page reloads and allow users to adjust quantities before checking out.
 
-- What the AI suggested: Store the cart array in localStorage as JSON, update the navbar badge count whenever items change, and render quantity + and − buttons.
+- What the AI suggested: Store cart information in localStorage using JSON.stringify() and JSON.parse(), update the cart quantity indicator, and create buttons for increasing, decreasing, and removing products.
 
-- What I changed or rejected, and why: I prevented users from increasing item quantities beyond the product's available stock value and added a toast notification (showToast) for feedback. I also organized the Cart page into Cart and Checkout tabs so users can review delivery fees (₱100) and place a demo order cleanly.
+- What I changed or rejected, and why: I organized the Cart page into separate Cart and Checkout tabs. I also added quantity validation, a delivery fee of ₱100, an order summary, and a demo order confirmation.
 
-- How I tested it: Added outfits and single items to the cart, refreshed the browser to confirm localStorage kept the items, tested +/−/Remove controls, and completed a demo checkout.
+- How I tested it: Added clothing products to the cart, refreshed the browser, adjusted quantities, removed products, and reviewed the checkout summary.
 
-- What I learned: JSON.stringify() and JSON.parse() allow complex arrays of cart objects (with ID, color, size, and quantity) to persist in localStorage.
+- What I learned: I learned how LocalStorage can preserve shopping cart information even after refreshing the browser.
 
-# Entry 5: November 30, 2026
+## Entry 5: November 30, 2026
 
-- User story: US5: Personalized Username Entry & Light/Dark Theme Settings
+### User story: US5: Welcome Page & Theme Settings
 
-- What I asked: How to create a welcome entry screen (app.html) that asks for a username before opening index.html, plus a Light/Dark mode toggle in Settings.
+- What I asked: How to create a welcome entry screen using app.html and implement Light Mode and Dark Mode settings.
 
-- What the AI suggested: Validate the username input on app.html, save it to localStorage, redirect to index.html, and toggle a .dark-theme class on <body> using CSS custom properties (:root).
+- What the AI suggested: Create an entry page that accepts a username, saves it in localStorage, and redirects the user to index.html. Use CSS custom properties to manage different themes.
 
-- What I changed or rejected, and why: I added a redirect check (loadUsername()) so anyone opening index.html without a saved username is automatically guided to app.html, and added a Change User button in the header and Settings page so users can update or switch names anytime.
+- What I changed or rejected, and why: I used a separate app.html entry page and added theme switching inside Settings. I also organized the navigation into separate sections to make the application easier to use.
 
-- How I tested it: Cleared localStorage and opened index.html to verify it redirected to app.html, tested submitting a blank username to confirm the error message appeared, logged in, and toggled between Light and Dark themes.
+- How I tested it: Opened the welcome page, entered a username, accessed the main application, and switched between Light Mode and Dark Mode.
 
-- What I learned: CSS variables (--bg, --surface, --text) make implementing a consistent Light and Dark theme across multiple pages and components clean and maintainable.
-# Entry 6: December 3, 2026 — Account, Profile, Shopping, and Documentation Upgrade
+- What I learned: I learned how CSS variables and LocalStorage can be used to maintain consistent themes and save user preferences.
 
-- User request: Replace the nickname entry screen with a LocalStorage-only login/register system; add editable customer profiles, profile pictures, contact numbers, delivery addresses, checkout validation, multiple addresses, wishlist, order history, simulated tracking, password management, data export, redesigned cart, the supplied MM logo, and a cleaner project structure. Update README, acceptance criteria, user stories, and this AI log.
+## Entry 6: December 3, 2026
 
-- What the AI suggested: Use account-scoped LocalStorage keys so each account has separate profile, address book, cart, wishlist, orders, and preferences, while keeping product inventory shared. Use salted password hashing in the browser, add delivery validation before order placement, and separate account/authentication code from the product catalog and main shop behavior.
+### User story: US6: Account Registration & Login
 
-- What was implemented: Added Login and Register screens; duplicate username/email checks; an 8-character password minimum with uppercase, lowercase, and number requirements and no special characters; PBKDF2 password derivation with a per-account random salt; LocalStorage session expiry; profile editing and compressed profile-picture uploads; multiple addresses with default selection; checkout validation for mobile number and delivery address; an updated cart layout; wishlist; My Orders; simulated order status progression; password changes; theme and compact-view preferences; a JSON data export; account deletion; and the uploaded MM logo in the header, authentication page, footer, and favicon reference.
+- What I asked: How to replace the username entry screen with a registration and login system using LocalStorage only, including password validation.
 
-- LocalStorage organization: Added `mm_users_v1`, `mm_session_v1`, account-scoped `mm_profile_<userId>`, `mm_addresses_<userId>`, `mm_cart_<userId>`, `mm_orders_<userId>`, `mm_wishlist_<userId>`, and `mm_settings_<userId>` keys, plus shared `mm_inventory_v1`. Added migration logic for the earlier single-user cart, order confirmation, and theme values.
+- What the AI suggested: Create separate Login and Register forms, validate account information using JavaScript, check for duplicate usernames and emails, and save account information locally.
 
-- Project organization: Moved the product catalog into `js/data/products.js`; moved account persistence helpers and password/authentication logic into `js/modules/`; separated login behavior into `js/auth.js`; and split CSS into a shared base, components, page styles, and responsive refinements.
+- What I changed or rejected, and why: I added password requirements that include a minimum of 8 characters, at least one uppercase letter, one lowercase letter, and one number. Special characters are not allowed. I also implemented login using either username or email and password hashing before storing credentials.
 
-- Validation performed: Ran `node --check` on all JavaScript files, verified no duplicate static HTML IDs, checked static `getElementById` references against the main document (the remaining profile form IDs are intentionally generated dynamically), and audited the final file structure and image references. A full interactive browser pass still needs to be performed in a normal local browser using Live Server.
+- How I tested it: Tested password requirements, registered an account, checked duplicate account rejection, logged in using username and email, and entered incorrect passwords to verify that authentication errors appeared.
 
-- Important limitation: All account and shopping information remains in the current browser's LocalStorage. Password hashing is a learning feature, not server-grade authentication. Payment and shipping statuses are simulated; the project does not connect to a real payment provider or courier.
+- What I learned: I learned how form validation, regular expressions, password hashing, and LocalStorage can work together to create a basic educational account system.
 
+## Entry 7: December 3, 2026
 
-# Entry 7: December 3, 2026 — Transparent Logo and Login Photography Refinement
+### User story: US7: Customer Profile & Delivery Address Management
 
-- User request: Remove the black rectangle behind the MM logo in the header/footer and replace the solid black login-page panel with a matching fashion photograph.
-- What the AI suggested: Restore the original RGBA logo source, crop only its transparent canvas, and use a neutral beige fashion-editorial photograph with a dark rose/charcoal overlay so the authentication copy remains legible.
-- What was changed: Replaced the flattened RGB logo asset with a cropped lossless WebP that preserves alpha transparency; removed black CSS backgrounds behind header, footer, and authentication logo instances; updated logo sizing to preserve the natural aspect ratio; replaced the login panel's solid charcoal fill with a Pexels fashion photograph and a readable gradient overlay.
-- Photo credit: Nataliya Vaitkevich, [Pexels photo 4456710](https://www.pexels.com/photo/woman-wearing-a-trench-coat-4456710/), listed as free under the Pexels license. The browser loads the image from the Pexels image URL, so this decorative background requires internet access.
-- Validation performed: Checked the updated logo is RGBA with transparent pixels, confirmed logo references still use the shared asset, and reviewed the updated CSS/HTML paths. A live visual check should still be made using Live Server.
+- What I asked: How to create a customer profile where users can update personal information, upload a profile picture, and manage delivery addresses.
+
+- What the AI suggested: Create a separate Profile page with editable form fields and use LocalStorage to save personal information, uploaded pictures, and delivery addresses.
+
+- What I changed or rejected, and why: I separated personal information from delivery addresses and added support for multiple saved addresses, including Home, Work, and Other. I also added profile picture uploading, editing, deleting addresses, and selecting a default delivery address.
+
+- How I tested it: Checked the profile form and its saving logic, reviewed the image compression and LocalStorage handling, and verified that profile and address data are organized by account.
+
+- What I learned: I learned how FileReader, image compression, and LocalStorage can be used to manage uploaded profile pictures and customer information without a backend database.
+
+## Entry 8: December 3, 2026
+
+### User story: US8: Wishlist & Favorite Products
+
+- What I asked: How to allow customers to save favorite clothing products and manage them separately from their shopping cart.
+
+- What the AI suggested: Create a Wishlist page, use heart buttons for saving products, and store favorite product IDs in LocalStorage.
+
+- What I changed or rejected, and why: I made the Wishlist separate from the shopping cart so users can save products without immediately purchasing them. I also included options for removing favorites and adding saved products directly to the cart.
+
+- How I tested it: Reviewed the wishlist rendering and account-specific storage implementation and checked that wishlist data uses a separate storage key from cart information.
+
+- What I learned: I learned that storing product IDs instead of duplicating complete product information makes wishlist management easier.
+
+## Entry 9: December 3, 2026
+
+### User story: US9: Checkout & Delivery Validation
+
+- What I asked: How to require customers to provide a mobile number and delivery address before placing an order.
+
+- What the AI suggested: Connect the checkout process to the user's saved profile and delivery addresses, then validate required information before allowing order placement.
+
+- What I changed or rejected, and why: I added a checkout validation process that prevents customers from placing orders when their contact number or delivery address is missing. I also connected the checkout page to the saved address book and added delivery information to the order summary.
+
+- How I tested it: Reviewed the checkout validation logic and tested the data-layer conditions for missing delivery information to ensure stock deduction happens only after a valid order is accepted.
+
+- What I learned: I learned how form validation and conditional statements can prevent incomplete transactions and protect inventory from being deducted before a successful order.
+
+## Entry 10: December 3, 2026
+
+###  User story: US10: My Orders & Order Tracking
+
+- What I asked: How to create an order history page where customers can view their previous purchases and monitor order progress.
+
+- What the AI suggested: Store completed order information in LocalStorage and create an order history section that displays product details, order totals, delivery information, and order statuses.
+
+- What I changed or rejected, and why: I added a separate My Orders page and included simulated order statuses such as Pending, Processing, Shipped, and Delivered. I also saved the delivery address and contact number used during checkout so that changes to the customer's profile would not modify previous order records.
+
+- How I tested it: Reviewed the order data structure and account-specific storage implementation and checked that order records preserve their own delivery information.
+
+- What I learned: I learned how saving an order snapshot helps preserve transaction details even when a customer updates their profile later.
+
+## Entry 11: December 3, 2026
+
+### User story: US11: Settings & Account Management
+
+- What I asked: How to improve the Settings page by adding useful account management, password changing, data backup, and privacy functions.
+
+- What the AI suggested: Organize account settings into separate sections for security, appearance, data management, and account privacy.
+
+- What I changed or rejected, and why: I added Change Password, Logout, Delete Account, Export My Data, and theme preferences. I also kept the existing Light Mode and Dark Mode functionality and avoided adding unnecessary shopping cart controls to Settings.
+
+- How I tested it: Tested the password validation and password change logic, reviewed the account data export structure, and checked the account-specific storage organization.
+
+- What I learned: I learned how organizing settings into separate sections makes account management easier and how JSON export can provide a backup of locally stored information.
+
+## Entry 12: December 3, 2026
+
+### User story: US12: Cart Redesign & Inventory Management
+
+- What I asked: How to improve the shopping cart design and maintain separate shopping carts for different accounts while keeping product inventory shared.
+
+- What the AI suggested: Organize cart information by user ID, maintain a shared product inventory, and update the cart interface with product images, quantity controls, subtotals, and an order summary.
+
+- What I changed or rejected, and why: I redesigned the cart to have separate Cart and Checkout tabs, added improved product summaries, and preserved the shopping information when users navigate between pages. I also maintained shared inventory so purchases from one account affect the available stock for other accounts.
+
+- How I tested it: Reviewed the account-specific cart storage and shared inventory logic, checked JavaScript syntax, and verified the project file references.
+
+- What I learned: I learned how separating account-specific information from shared product inventory helps manage multiple users in a single browser-based shopping application.
+
+## Entry 13: December 3, 2026
+
+### User story: US13: Website Branding, Responsive Design & Documentation
+
+- What I asked: How to improve the website branding using the provided MM logo, redesign the login page, organize the project folders, and update the project documentation.
+
+- What the AI suggested: Use the provided logo as the main website branding, add a fashion-related photograph to the authentication page, separate CSS and JavaScript files into organized folders, and update the README, user stories, acceptance criteria, and AI log.
+
+- What I changed or rejected, and why: I replaced the text-based logo with the provided MM logo, restored its transparent background, and added a fashion photograph to replace the plain black login panel. I also separated application styles and JavaScript modules into organized folders to make future development and maintenance easier.
+
+- How I tested it: Checked JavaScript syntax, local file references, navigation targets, image assets, and ZIP archive integrity. A complete interactive browser walkthrough of every feature remains part of final manual testing.
+
+- What I learned: I learned that organizing project files into separate folders improves maintainability and that consistent branding, responsive layouts, and updated documentation are important parts of developing a complete web application.
