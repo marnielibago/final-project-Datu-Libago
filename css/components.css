@@ -1,0 +1,212 @@
+/* Shared visual refinements for the Mode Match brand and account controls. */
+.logo-image {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+}
+.logo-image img {
+  width: 90px;
+  height: 52px;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 0;
+  background: transparent;
+}
+.footer-logo img {
+  width: 80px;
+  height: 46px;
+}
+.site-header {
+  gap: 18px;
+}
+.main-nav {
+  flex-wrap: wrap;
+}
+.user-area {
+  margin-left: auto;
+}
+.account-menu {
+  position: relative;
+}
+.account-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 5px 10px 5px 5px;
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 700;
+}
+.account-trigger img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.account-dropdown {
+  display: none;
+  position: absolute;
+  top: calc(100% + 9px);
+  right: 0;
+  z-index: 40;
+  min-width: 175px;
+  padding: 7px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+.account-menu:hover .account-dropdown,
+.account-menu.menu-open .account-dropdown,
+.account-menu:focus-within .account-dropdown {
+  display: grid;
+}
+.account-dropdown button {
+  border: 0;
+  text-align: left;
+  padding: 11px;
+  border-radius: 8px;
+  color: var(--text);
+  background: transparent;
+}
+.account-dropdown button:hover {
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+}
+#logout-button {
+  color: var(--danger);
+}
+.favorite-button {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 50%;
+  color: #7f4852;
+  background: rgba(255, 255, 255, 0.92);
+  font-size: 23px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+.favorite-button.is-favorite,
+.detail-favorite.is-favorite {
+  color: var(--accent-dark);
+  background: var(--accent-soft);
+}
+.detail-favorite {
+  border-color: var(--line);
+}
+.product-image-wrap {
+  position: relative;
+}
+.empty-state {
+  width: min(700px, 100%);
+  margin: 30px auto;
+  padding: 48px 24px;
+  text-align: center;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+.empty-state h2 {
+  margin: 10px 0;
+}
+.empty-state p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+.empty-state-icon {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: 28px;
+}
+.empty-inline {
+  padding: 20px;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  color: var(--muted);
+}
+.empty-inline p {
+  margin-bottom: 0;
+}
+.soft-tag,
+.default-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: 99px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+.card-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+.card-heading h2 {
+  margin: 0 0 6px;
+}
+.card-heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.form-action-row {
+  display: flex;
+  gap: 10px;
+  grid-column: 1 / -1;
+  padding-top: 6px;
+}
+.full-span {
+  grid-column: 1 / -1;
+}
+.checkbox-label {
+  display: flex !important;
+  align-items: center;
+  gap: 9px;
+  font-weight: 600;
+}
+.checkbox-label input {
+  width: auto !important;
+}
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.footer-links button {
+  border: 0;
+  background: transparent;
+  color: var(--accent-dark);
+  font-weight: 700;
+  font-size: 12px;
+}
+.compact-view .product-grid {
+  gap: 9px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+/* Cart and checkout panels behave like real tabs; only the selected panel is visible. */
+.cart-panel:not(.active-tab-panel) {
+  display: none;
+}
+.cart-panel.active-tab-panel {
+  display: block;
+}

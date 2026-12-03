@@ -1,0 +1,357 @@
+/* Profile, address book, wishlist, orders, and account settings. */
+.profile-layout {
+  display: grid;
+  gap: 20px;
+}
+.profile-card,
+.settings-card {
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.profile-identity-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.profile-identity {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-width: 0;
+}
+.profile-photo {
+  width: 104px;
+  height: 104px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--accent-soft);
+  background: var(--surface-soft);
+}
+.profile-identity h2 {
+  margin: 5px 0;
+}
+.profile-identity p {
+  margin: 0;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.upload-picture-button {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.profile-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px 18px;
+}
+.profile-form-grid label {
+  display: grid;
+  gap: 7px;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 800;
+}
+.profile-form-grid input,
+.profile-form-grid select {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+}
+.profile-form-grid small {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 400;
+}
+.address-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.address-card {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+}
+.address-card.default-address {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+.address-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 13px;
+}
+.address-card > strong {
+  display: block;
+  margin-bottom: 6px;
+}
+.address-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.address-card small {
+  color: var(--muted);
+}
+.address-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 14px;
+}
+.address-actions .small-button,
+.address-actions .remove-button {
+  padding: 7px 9px;
+  font-size: 11px;
+}
+.address-form-wrap {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.address-form-wrap h3 {
+  margin-top: 0;
+}
+.settings-stack {
+  display: grid;
+  gap: 18px;
+}
+.settings-card h2 {
+  margin: 0 0 6px;
+}
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 17px 0;
+  border-top: 1px solid var(--line);
+}
+.setting-row h3 {
+  margin: 0 0 5px;
+  font-size: 15px;
+}
+.setting-row p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+.theme-switch {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 8px;
+  background: var(--surface-soft);
+}
+.theme-button {
+  padding: 9px 13px;
+  border: 0;
+  border-radius: 6px;
+  color: var(--muted);
+  background: transparent;
+  font-weight: 800;
+}
+.theme-button.active {
+  color: var(--accent-dark);
+  background: var(--surface);
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.07);
+}
+.switch-control {
+  position: relative;
+  width: 46px;
+  height: 26px;
+  flex: 0 0 auto;
+}
+.switch-control input {
+  position: absolute;
+  opacity: 0;
+}
+.switch-control span {
+  position: absolute;
+  inset: 0;
+  border-radius: 99px;
+  background: var(--line);
+  cursor: pointer;
+  transition: 0.2s;
+}
+.switch-control span::before {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: white;
+  transition: 0.2s;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+.switch-control input:checked + span {
+  background: var(--accent);
+}
+.switch-control input:checked + span::before {
+  transform: translateX(20px);
+}
+.password-hint,
+.settings-footnote {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+.danger-settings {
+  border-color: #d9a2a2;
+}
+.danger-button {
+  padding: 11px 15px;
+  border: 1px solid var(--danger);
+  border-radius: 8px;
+  color: var(--danger);
+  background: transparent;
+  font-weight: 800;
+}
+.danger-button:hover {
+  color: white;
+  background: var(--danger);
+}
+.settings-footnote {
+  text-align: center;
+}
+.orders-list {
+  display: grid;
+  gap: 17px;
+}
+.order-card {
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.order-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding-bottom: 17px;
+  border-bottom: 1px solid var(--line);
+}
+.order-card-top h3 {
+  margin: 5px 0 0;
+  font-size: 14px;
+}
+.status-pill {
+  padding: 6px 11px;
+  border-radius: 99px;
+  color: var(--accent-dark);
+  background: var(--accent-soft);
+  font-size: 11px;
+  font-weight: 900;
+}
+.status-delivered {
+  color: var(--success);
+  background: rgba(47, 118, 85, 0.12);
+}
+.order-product-list {
+  display: grid;
+  gap: 12px;
+  padding: 16px 0;
+}
+.order-product-row {
+  display: grid;
+  grid-template-columns: 64px 1fr auto;
+  align-items: center;
+  gap: 13px;
+}
+.order-product-row img {
+  width: 64px;
+  height: 70px;
+  border-radius: 8px;
+  object-fit: cover;
+  background: var(--surface-soft);
+}
+.order-product-row div {
+  display: grid;
+  gap: 5px;
+}
+.order-product-row small {
+  color: var(--muted);
+}
+.order-product-row b {
+  white-space: nowrap;
+}
+.order-progress {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+  padding: 15px 0 18px;
+}
+.progress-step {
+  display: grid;
+  justify-items: center;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 10px;
+}
+.progress-step span {
+  width: 100%;
+  height: 4px;
+  border-radius: 99px;
+  background: var(--line);
+}
+.progress-step.done span {
+  background: var(--accent);
+}
+.progress-step.done small {
+  color: var(--accent-dark);
+  font-weight: 800;
+}
+.order-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 15px;
+  border-top: 1px solid var(--line);
+}
+.order-bottom > div:first-child {
+  display: grid;
+  gap: 4px;
+  max-width: 70%;
+}
+.order-bottom span,
+.order-bottom small {
+  color: var(--muted);
+  font-size: 11px;
+}
+.order-bottom strong {
+  font-size: 12px;
+  line-height: 1.5;
+}
+.order-total {
+  display: grid;
+  align-content: start;
+  text-align: right;
+}
+.advance-order-button {
+  margin-top: 15px;
+}
+.delivered-note {
+  margin: 14px 0 0;
+  color: var(--success);
+  font-size: 12px;
+  font-weight: 800;
+}

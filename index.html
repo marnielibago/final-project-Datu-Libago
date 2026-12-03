@@ -5,26 +5,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mode Match | Fashion Store</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/webp" href="assets/brand/mode-match-logo.webp">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
      <!--MAIN HEADER AND NAVIGATION-->
     <header class="site-header">
-        <a href="#" class="logo" data-page="home">Mode<span>Match.</span></a>
+        <a href="#home" class="logo logo-image" data-page="home" aria-label="Mode Match home"><img src="assets/brand/mode-match-logo.webp" alt="Mode Match MM logo"></a>
 
         <nav class="main-nav" aria-label="Main navigation">
             <button class="nav-button active" data-page="home">Home</button>
             <button class="nav-button" data-page="lookbook">Lookbook</button>
             <button class="nav-button" data-page="builder">Outfit Builder</button>
+            <button class="nav-button" data-page="wishlist">Wishlist <span id="wishlist-count">0</span></button>
             <button class="nav-button cart-nav-button" data-page="cart">Cart <span id="cart-count">0</span></button>
-            <button class="nav-button" data-page="settings">Settings</button>
+            <button class="nav-button" data-page="orders">My Orders</button>
             <button class="nav-button" data-page="about">About</button>
         </nav>
 
-        <div class="user-area">
-            <span id="welcome-name">Hi, User</span>
-            <button id="logout-button" class="text-button">Change User</button>
+        <div class="user-area account-menu">
+            <button class="account-trigger" data-page="profile" aria-label="Open profile">
+                <img id="header-avatar" src="assets/brand/default-avatar.svg" alt="Profile picture">
+                <span id="welcome-name">Hi, User</span>
+            </button>
+            <div class="account-dropdown">
+                <button data-page="profile">My Profile</button>
+                <button data-page="settings">Settings</button>
+                <button id="logout-button">Log out</button>
+            </div>
         </div>
     </header>
 
@@ -208,33 +217,44 @@
             <div id="checkout-panel" class="checkout-panel tab-panel"></div>
         </section>
 
+        <!-- CUSTOMER PROFILE -->
+        <section id="page-profile" class="app-page">
+            <div class="section-heading">
+                <p class="eyebrow">YOUR ACCOUNT</p>
+                <h1>My Profile</h1>
+                <p>Manage your personal information and delivery addresses.</p>
+            </div>
+            <div id="profile-content" class="profile-layout"></div>
+        </section>
+
+        <!-- WISHLIST -->
+        <section id="page-wishlist" class="app-page">
+            <div class="section-heading">
+                <p class="eyebrow">SAVED FOR LATER</p>
+                <h1>My Wishlist</h1>
+                <p>Your favorite pieces, all in one place.</p>
+            </div>
+            <div id="wishlist-content" class="product-grid"></div>
+        </section>
+
+        <!-- ORDER HISTORY -->
+        <section id="page-orders" class="app-page">
+            <div class="section-heading">
+                <p class="eyebrow">YOUR PURCHASES</p>
+                <h1>My Orders</h1>
+                <p>Review your purchases and follow their demo order status.</p>
+            </div>
+            <div id="orders-content" class="orders-list"></div>
+        </section>
+
         <!-- SETTINGS -->
         <section id="page-settings" class="app-page narrow-page">
             <div class="section-heading">
                 <p class="eyebrow">YOUR PREFERENCES</p>
                 <h1>Settings</h1>
-                <p>Manage simple Mode Match preferences.</p>
+                <p>Manage appearance, account security, and your local data.</p>
             </div>
-
-            <div class="settings-card">
-                <div class="setting-row">
-                    <div>
-                        <h3>Username</h3>
-                        <p id="settings-username">User</p>
-                    </div>
-                    <button id="change-username-button" class="small-button">Change</button>
-                </div>
-                <div class="setting-row">
-                    <div>
-                        <h3>Appearance</h3>
-                        <p>Choose how Mode Match looks.</p>
-                    </div>
-                    <div class="theme-switch">
-                        <button class="theme-button" data-theme="light">Light</button>
-                        <button class="theme-button" data-theme="dark">Dark</button>
-                    </div>
-                </div>
-            </div>
+            <div id="settings-content" class="settings-stack"></div>
         </section>
 
           <!-- ABOUT PAGE -->
@@ -295,11 +315,11 @@
 
     <!-- FOOTER -->
     <footer>
-        <a href="#home" class="logo footer-logo">Mode<span>Match.</span></a>
+        <a href="#home" class="logo logo-image footer-logo" data-page="home"><img src="assets/brand/mode-match-logo.webp" alt="Mode Match MM logo"></a>
         <p>Discover your style. Find your match.</p>
         <p class="copyright">© 2026 Mode Match. All rights reserved.</p>
     </footer>
 
-    <script src="script.js"></script>
+    <script type="module" src="js/app.js"></script>
 </body>
 </html>

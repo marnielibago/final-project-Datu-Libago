@@ -38,7 +38,7 @@
 
 - What I changed or rejected, and why: I added logic to disable out-of-stock sizes and prevent adding items to the cart if no size is selected (for clothing with sizes) or if stock reaches zero. I also styled the Size Guide modal as a clean measurement table (S, M, L, XL for Chest, Waist, and Hip).
 
-- ow I tested it: Clicked View Product on several items, switched color swatches and sizes, opened and closed the Size Guide modal, and verified that out-of-stock buttons are disabled.
+- How I tested it: Clicked View Product on several items, switched color swatches and sizes, opened and closed the Size Guide modal, and verified that out-of-stock buttons are disabled.
 
 - What I learned: Using data-* attributes with event delegation on document lets dynamically generated buttons (like swatches, sizes, and modal triggers) work reliably without re-attaching event listeners.
 
@@ -69,3 +69,27 @@
 - How I tested it: Cleared localStorage and opened index.html to verify it redirected to app.html, tested submitting a blank username to confirm the error message appeared, logged in, and toggled between Light and Dark themes.
 
 - What I learned: CSS variables (--bg, --surface, --text) make implementing a consistent Light and Dark theme across multiple pages and components clean and maintainable.
+# Entry 6: December 3, 2026 — Account, Profile, Shopping, and Documentation Upgrade
+
+- User request: Replace the nickname entry screen with a LocalStorage-only login/register system; add editable customer profiles, profile pictures, contact numbers, delivery addresses, checkout validation, multiple addresses, wishlist, order history, simulated tracking, password management, data export, redesigned cart, the supplied MM logo, and a cleaner project structure. Update README, acceptance criteria, user stories, and this AI log.
+
+- What the AI suggested: Use account-scoped LocalStorage keys so each account has separate profile, address book, cart, wishlist, orders, and preferences, while keeping product inventory shared. Use salted password hashing in the browser, add delivery validation before order placement, and separate account/authentication code from the product catalog and main shop behavior.
+
+- What was implemented: Added Login and Register screens; duplicate username/email checks; an 8-character password minimum with uppercase, lowercase, and number requirements and no special characters; PBKDF2 password derivation with a per-account random salt; LocalStorage session expiry; profile editing and compressed profile-picture uploads; multiple addresses with default selection; checkout validation for mobile number and delivery address; an updated cart layout; wishlist; My Orders; simulated order status progression; password changes; theme and compact-view preferences; a JSON data export; account deletion; and the uploaded MM logo in the header, authentication page, footer, and favicon reference.
+
+- LocalStorage organization: Added `mm_users_v1`, `mm_session_v1`, account-scoped `mm_profile_<userId>`, `mm_addresses_<userId>`, `mm_cart_<userId>`, `mm_orders_<userId>`, `mm_wishlist_<userId>`, and `mm_settings_<userId>` keys, plus shared `mm_inventory_v1`. Added migration logic for the earlier single-user cart, order confirmation, and theme values.
+
+- Project organization: Moved the product catalog into `js/data/products.js`; moved account persistence helpers and password/authentication logic into `js/modules/`; separated login behavior into `js/auth.js`; and split CSS into a shared base, components, page styles, and responsive refinements.
+
+- Validation performed: Ran `node --check` on all JavaScript files, verified no duplicate static HTML IDs, checked static `getElementById` references against the main document (the remaining profile form IDs are intentionally generated dynamically), and audited the final file structure and image references. A full interactive browser pass still needs to be performed in a normal local browser using Live Server.
+
+- Important limitation: All account and shopping information remains in the current browser's LocalStorage. Password hashing is a learning feature, not server-grade authentication. Payment and shipping statuses are simulated; the project does not connect to a real payment provider or courier.
+
+
+# Entry 7: December 3, 2026 — Transparent Logo and Login Photography Refinement
+
+- User request: Remove the black rectangle behind the MM logo in the header/footer and replace the solid black login-page panel with a matching fashion photograph.
+- What the AI suggested: Restore the original RGBA logo source, crop only its transparent canvas, and use a neutral beige fashion-editorial photograph with a dark rose/charcoal overlay so the authentication copy remains legible.
+- What was changed: Replaced the flattened RGB logo asset with a cropped lossless WebP that preserves alpha transparency; removed black CSS backgrounds behind header, footer, and authentication logo instances; updated logo sizing to preserve the natural aspect ratio; replaced the login panel's solid charcoal fill with a Pexels fashion photograph and a readable gradient overlay.
+- Photo credit: Nataliya Vaitkevich, [Pexels photo 4456710](https://www.pexels.com/photo/woman-wearing-a-trench-coat-4456710/), listed as free under the Pexels license. The browser loads the image from the Pexels image URL, so this decorative background requires internet access.
+- Validation performed: Checked the updated logo is RGBA with transparent pixels, confirmed logo references still use the shared asset, and reviewed the updated CSS/HTML paths. A live visual check should still be made using Live Server.

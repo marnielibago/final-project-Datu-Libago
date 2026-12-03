@@ -3,25 +3,80 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mode Match | Welcome</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta name="theme-color" content="#f7f5f2">
+    <title>Mode Match | Login or Register</title>
+    <link rel="icon" type="image/webp" href="assets/brand/mode-match-logo.webp">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body class="auth-page">
+    <main class="auth-shell">
+        <section class="auth-brand-panel" aria-label="Mode Match introduction">
+            <img class="auth-logo" src="assets/brand/mode-match-logo.webp" alt="Mode Match MM logo">
+            <p class="eyebrow">YOUR STYLE. YOUR MATCH.</p>
+            <h1>Find pieces that feel like you.</h1>
+            <p>Discover clothing, save your favorite looks, and build a wardrobe that matches your style.</p>
+            <div class="auth-brand-note">A fashion styling and shopping experience.</div>
+        </section>
 
-    <!--USERNAME / ENTRY SCREEN-->
+        <section class="auth-card" aria-labelledby="auth-heading">
+            <div class="auth-card-heading">
+                <p class="eyebrow">WELCOME TO MODE MATCH</p>
+                <h2 id="auth-heading">Welcome back</h2>
+                <p class="auth-text">Sign in or create your personal style account.</p>
+            </div>
+            <div class="auth-tabs" role="tablist" aria-label="Account access">
+                <button type="button" class="auth-tab active" data-auth-tab="login" role="tab" aria-selected="true">Login</button>
+                <button type="button" class="auth-tab" data-auth-tab="register" role="tab" aria-selected="false">Create Account</button>
+            </div>
 
-    <main class="auth-card">
-        <p class="eyebrow">MODE MATCH</p>
-        <h1>Welcome to Mode Match</h1>
-        <p class="auth-text">Create your style space by entering a username.</p>
+            <div id="login-panel" class="auth-panel">
+                <form id="login-form" class="auth-form">
+                    <label for="login-identity">Username or email</label>
+                    <input id="login-identity" name="identity" type="text" autocomplete="username" placeholder="Enter your username or email" required>
+                    <label for="login-password">Password</label>
+                    <div class="password-field">
+                        <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+                        <button type="button" class="password-toggle" data-toggle-password="login-password">Show</button>
+                    </div>
+                    <label class="remember-row"><input type="checkbox" name="remember" checked> Keep me signed in on this browser</label>
+                    <button type="submit" class="primary-button auth-submit">Login</button>
+                </form>
+                <p class="auth-switch-note">New to Mode Match? <button type="button" class="inline-link" data-auth-tab="register">Create an account</button></p>
+            </div>
 
-        <form id="username-form" class="auth-form">
-            <label for="username-input">Username</label>
-            <input id="username-input" type="text" maxlength="20" placeholder="Enter your username" autocomplete="off" required>
-            <p id="username-error" class="form-error" aria-live="polite"></p>
-            <button type="submit" class="primary-button">Enter Mode Match</button>
-        </form>
+            <div id="register-panel" class="auth-panel" hidden>
+                <form id="register-form" class="auth-form">
+                    <label for="register-fullname">Full name</label>
+                    <input id="register-fullname" name="fullName" type="text" autocomplete="name" placeholder="Enter your full name" required>
+                    <label for="register-username">Username</label>
+                    <input id="register-username" name="username" type="text" minlength="3" maxlength="20" autocomplete="username" placeholder="Choose a username" required>
+                    <small class="field-hint">3–20 characters. Letters, numbers, dots, underscores, and hyphens.</small>
+                    <label for="register-email">Email address</label>
+                    <input id="register-email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required>
+                    <label for="register-password">Password</label>
+                    <div class="password-field">
+                        <input id="register-password" name="password" type="password" autocomplete="new-password" placeholder="Create a password" required>
+                        <button type="button" class="password-toggle" data-toggle-password="register-password">Show</button>
+                    </div>
+                    <div class="password-rules" aria-label="Password requirements">
+                        <p data-password-rule="length"><span>○</span> At least 8 characters</p>
+                        <p data-password-rule="uppercase"><span>○</span> At least 1 uppercase letter</p>
+                        <p data-password-rule="lowercase"><span>○</span> At least 1 lowercase letter</p>
+                        <p data-password-rule="number"><span>○</span> At least 1 number</p>
+                        <p data-password-rule="noSpecial"><span>○</span> Letters and numbers only; no special characters</p>
+                    </div>
+                    <label for="register-confirm">Confirm password</label>
+                    <div class="password-field">
+                        <input id="register-confirm" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Re-enter your password" required>
+                        <button type="button" class="password-toggle" data-toggle-password="register-confirm">Show</button>
+                    </div>
+                     <p id="auth-message" class="form-error auth-message" role="status" aria-live="polite"></p>
+                    <button type="submit" class="primary-button auth-submit">Create Account</button>
+                </form>
+                <p class="auth-switch-note">Already have an account? <button type="button" class="inline-link" data-auth-tab="login">Login</button></p>
+            </div>
+        </section>
     </main>
-    <script src="script.js"></script>
+    <script type="module" src="js/auth.js"></script>
 </body>
 </html>

@@ -73,7 +73,7 @@ img {
 }
 
 /* ==========================================
-   USERNAME ENTRY PAGE
+   AUTHENTICATION PAGE
 ========================================== */
 .auth-page {
   min-height: 100vh;
@@ -846,7 +846,6 @@ img {
   object-position: center;
   background: var(--surface);
 }
-
 
 .builder-product-content {
   padding: 13px;
