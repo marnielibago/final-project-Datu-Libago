@@ -46,8 +46,8 @@ Mode Match is a responsive, browser-based fashion styling and shopping applicati
 
 ## Team
 
-Aiza Mae L. Datu
-Marnie O. Libago
+- Aiza Mae L. Datu
+- Marnie O. Libago
 
 ## Live Link
 - GITHUB ACTIONS: https://marnielibago.github.io/final-project-Datu-Libago/app.html
